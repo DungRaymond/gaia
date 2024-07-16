@@ -112,7 +112,7 @@ export default function NavbarMobileView() {
             router.push('/')
           }}>
             
-            <Image width={124} height={46} style={{padding: 'auto 0'}} alt='navbar-logo' src={"/logo-teal.png"} />
+            <Image width={124} height={46} style={{padding: 'auto 0'}} alt='navbar-logo' src={"/gaia-white.webp"} />
           </button>
         </Grid>
 

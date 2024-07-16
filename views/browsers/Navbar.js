@@ -1,59 +1,46 @@
 import * as React from 'react';
 import { Grid, Typography } from "@mui/material"
 import Link from 'next/link';
-import PhoneIcon from '@mui/icons-material/Phone';
-import MailIcon from '@mui/icons-material/Mail';
+// import PhoneIcon from '@mui/icons-material/Phone';
+// import MailIcon from '@mui/icons-material/Mail';
+import Image from 'next/image'
+import Button from '@mui/material/Button';
+import { createTheme } from '@mui/material/styles';
+
+const theme = createTheme({
+  palette: {
+    black: {
+      main: 'transparent',
+      light: '#E9DB5D',
+      dark: '#000',
+      contrastText: '#242105',
+    },
+  },
+});
+
 
 export default function NavbarBrowserView() {
 
   return(
-    <Grid container spacing={0} alignItems="center" justifyContent="center">
-  
-      <Grid item container spacing={1} xs={6} sm={6} md={4} lg={3} alignItems="center" alignContent={'center'} justifyContent="flex-start" border={'1px solid green'}>
-        <Grid item xs={5} sm={5} md={5} lg={5} xl={5}>
-          <Link href='/'>
-            <p id='headBar_phone' className='headBar_text'>
-              <PhoneIcon className='headBar_text_icon' fontSize='0.9em'></PhoneIcon>
-              <span>
-                0334466664
-              </span>
-            </p>
-          </Link>
-        </Grid>
-        <Grid item xs={5} sm={7} md={7} lg={7}>
-            <Link href='/'>
-              <p id='headBar_mail' className='headBar_text'>
-                <MailIcon className='headBar_text_icon' fontSize='1.4em'></MailIcon>
-                <span>
-                  info@gaiacosmetics.vn
-                </span>
-              </p>
-            </Link>
-        </Grid>
+    <Grid container spacing={0} alignItems="center" justifyContent="stretch" height={100} sx={{
+      fontSize: 14,
+      fontWeight: 400,
+    }}>
+      <Grid item container lg={6} spacing={1} direction={'row'} alignItems={'center'} justifyContent={'space-between'}>
+        <Image src={'/gaia-mono.png'} alt='logo' width={260} height='100' />
+        
+        <Link href={'/'}              className='nav-link'>Trang chính</Link>
+        <Link href={'/shop'}          className='nav-link'>Mua hàng</Link> 
+        <Link href={'/professional'}  className='nav-link'>Chuyên gia</Link> 
+        <Link href={'/education'}     className='nav-link'>Tư vấn</Link> 
+        <Link href={'/about'}         className='nav-link'>Về chúng tôi</Link> 
       </Grid>
 
-      <Grid container item spacing={2} xs={6} sm={4} md={4} lg={4} alignItems="center" justifyContent="flex-end" border={'1px solid red'}>
-        <Grid item sm={3}>
-          <Link href='/stores'>
-            <p className='headBar_text'>
-              Hệ thống cửa hàng
-            </p>
-          </Link>
-        </Grid>
-        <Grid item sm={3}>
-          <Link href='/'>
-            <p className='headBar_text'>
-              Theo dõi đơn hàng
-            </p>
-          </Link>
-        </Grid>
-        <Grid item sm={2}>
-          <Link href='/'>
-            <p className='headBar_text'>
-              Tài khoản
-            </p>
-          </Link>
-        </Grid>
+      <Grid item container lg={6} spacing={1} direction={'row'} alignItems={'center'} justifyContent={'flex-end'}>
+        
+          VND
+        
+
       </Grid>
     </Grid>
   )
