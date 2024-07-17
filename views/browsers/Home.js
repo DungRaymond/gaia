@@ -51,7 +51,7 @@ export default function HomeBrowserView() {
           style={{backgroundColor: 'rgba(0,0,0,0.3)', position: 'relative',
               top: -158,
           }}>
-            <Image width={1549} height={555} src={'/banner/banner-home-5_1.png'} alt='banner-home' /> 
+            <Image width={1549} height={555} src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} alt='banner-home' /> 
       </Grid>
     </>
   );
