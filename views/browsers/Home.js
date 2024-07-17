@@ -8,7 +8,7 @@ export default function HomeBrowserView() {
     <>
       <Grid container alignItems={'center'} justifyContent={'stretch'} lg={12} spacing={0}>
         <video width={1549} height={748} autoPlay playsInline muted loop preload='true' style={{zIndex: -99}}>
-          <source src='/video1.mp4' type='video/mp4' />
+          <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231318/gaia/video1.mp4' type='video/mp4' />
         </video>
         {/* <div width={1549} height={748} style={{position: 'relative', zIndex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
             
