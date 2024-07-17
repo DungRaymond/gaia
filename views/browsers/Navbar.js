@@ -22,12 +22,13 @@ const theme = createTheme({
 export default function NavbarBrowserView() {
 
   return(
-    <Grid container spacing={0} alignItems="center" justifyContent="stretch" height={100} sx={{
+    <Grid container spacing={0} alignItems="center" justifyContent="space-between" height={100} sx={{
       fontSize: 14,
       fontWeight: 400,
     }}>
-      <Grid item container lg={6} spacing={1} direction={'row'} alignItems={'center'} justifyContent={'space-between'}>
-        <Image src={'/gaia-mono.png'} alt='logo' width={260} height='100' />
+      <Grid item container lg={6} spacing={0} direction={'row'} alignItems={'center'} justifyContent={'space-between'}>
+        <Image src={'/gaia-mono.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={224} height={56} 
+        style={{objectFit: "contain", marginTop: 14, marginLeft: 0, marginRight: '-24px'}}/>
         
         <Link href={'/'}              className='nav-link'>Trang chính</Link>
         <Link href={'/shop'}          className='nav-link'>Mua hàng</Link> 
@@ -36,11 +37,12 @@ export default function NavbarBrowserView() {
         <Link href={'/about'}         className='nav-link'>Về chúng tôi</Link> 
       </Grid>
 
-      <Grid item container lg={6} spacing={1} direction={'row'} alignItems={'center'} justifyContent={'flex-end'}>
-        
-          VND
-        
+      <Grid item container lg={5} spacing={1}>
 
+      </Grid>
+
+      <Grid item container lg={1} spacing={0} direction={'row'} alignItems={'center'} justifyContent={'flex-end'}>
+          <Button style={{color: '#000', marginRight: 0, fontWeight: 400}}>VND</Button>
       </Grid>
     </Grid>
   )

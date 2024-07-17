@@ -34,7 +34,7 @@ export default function FooterMobileView(_font) {
             margin: 0
           }}>
 
-            <Image alt="logo" src="/logo-teal.png" fill />
+            <Image alt="logo" src="/gaia-mono.png" fill />
           </Box>
         </Grid>
 
