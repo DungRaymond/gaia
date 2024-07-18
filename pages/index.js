@@ -36,6 +36,12 @@ export default function Home() {
   } else {
     return (
       <>
+        <Head>
+          <title>Gaia Cosmeceuticals</title>
+          <meta name="description" content="Gaia Cosmeceuticals" />
+          <meta name="viewport" content="width=device-width, initial-scale=1" />
+          <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
+        </Head>
         <main>
           <DynamicMobileHome>
             
