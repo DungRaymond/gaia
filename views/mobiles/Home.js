@@ -4,7 +4,6 @@ import { useRef, useState, useCallback } from 'react'
 import { Montserrat } from "next/font/google";
 import { Montserrat_Alternates } from "next/font/google";
 import { useRouter } from 'next/router'
-import zIndex from "@mui/material/styles/zIndex";
 import Link from "next/link";
 
 const mont = Montserrat({
