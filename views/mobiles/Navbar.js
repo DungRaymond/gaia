@@ -105,14 +105,18 @@ export default function NavbarMobileView() {
         </Grid>
 
 
-        <Grid container item spacing={0} xs={2} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'flex-end'} >
+        <Grid container item spacing={0} xs={2} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'flex-end'}
+            sx={{}} >
           {/* <Grid item  */}
           <button onClick={(e) => {
             e.preventDefault();
             router.push('/')
           }}>
             
-            <Image width={124} height={46} style={{padding: 'auto 0'}} alt='navbar-logo' src={"/gaia-white.webp"} />
+            <Image src={'/gaia-mono.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={0} height={0} 
+                  style={{objectFit: "contain", fontSize: "calc(2vw - 10px)",
+                          width: "36vw", height: 'auto'
+                  }}/>
           </button>
         </Grid>
 

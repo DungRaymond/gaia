@@ -4,6 +4,8 @@ import { useRef, useState, useCallback } from 'react'
 import { Montserrat } from "next/font/google";
 import { Montserrat_Alternates } from "next/font/google";
 import { useRouter } from 'next/router'
+import zIndex from "@mui/material/styles/zIndex";
+import Link from "next/link";
 
 const mont = Montserrat({
   subsets: ['latin'],
@@ -25,145 +27,69 @@ export default function HomeMobileView() {
   ]
   const containerRef = useRef(null);
 
-  const bannerSm = (imgpath, urlpath) => {
     return (
-      <Box sx={{
-        width: `calc(100vw)`,
-        height: `calc(100vw/2 - 30px)`,
-        position: 'relative',
-        margin: 0,
-        padding: 0
-      }}
-      onClick={(event) => {
-        event.preventDefault();
-        router.push('/collections/combo-tre-hoa')
-      }}
-      >
-        <Image fill alt="blog" src="/flyer/age_miracle_routine.jpg" />
-      </Box>
-    )
-  }
-  const bannerMd = (imgpath, urlpath) => {
-    return (
-      <Box sx={{
-        width: `calc(48vw)`,
-        height: `calc(48vw/2 - 30px)`,
-        position: 'relative',
-        margin: 0,
-        padding: 0
-      }}
-      onClick={(event) => {
-        event.preventDefault();
-        router.push('/collections/combo-tre-hoa')
-      }}
-      >
-        <Image fill alt="blog" src="/flyer/age_miracle_routine.jpg" />
-      </Box>
-    )
-  }
-
-  const banner = (bpath) => {
-    return (
-      <Paper sx={{ m: 1 }} elevation={4}>
-        <Box sx={{
-            width: `calc(100vw)`,
-            height: `calc(100vw/2)`,
-            position: 'relative',
-            margin: 0,
-            padding: 0
-        }}>
-          <Image fill alt='banner' src={bannerList[bpath]} />
-        </Box>
-      </Paper>
-    );
-
-  } 
-
-  const [slide, setSlide] = useState(1);
-  const switchSlide = () => {
-    setTimeout(() => {
-      if(slide == 3) {
-        setSlide(slide - 2)
-      } else {
-        setSlide(slide + 1)
-      }
-    }, 3500)
-  }
-  return (
-    <>
-      
-
-        <Box id="here"
-            ref={containerRef}
-            sx={{
-              width: `calc(100vw)`,
-              height: `calc(100vw/2 + 12px)`,
-              position: 'relative',
-              display: 'flex',
-              overflow: 'hidden',
-              justifyContent: 'center',
-              padding: 0,
-              margin: 0
-        }}>
-          <Slide direction="up" in={slide == 1 && true} container={containerRef.current} mountOnEnter timeout={{appear: 0, enter: 500, exit: 0}} unmountOnExit addEndListener={switchSlide}>
-              {banner(0)}
-          </Slide>
-          <Slide direction="up" in={slide == 2 && true} container={containerRef.current} mountOnEnter timeout={{appear: 0, enter: 500, exit: 0}} unmountOnExit addEndListener={switchSlide}>
-              {banner(1)}
-          </Slide>
-          <Slide direction="up" in={slide == 3 && true} container={containerRef.current} mountOnEnter timeout={{appear: 0, enter: 500, exit: 0}} unmountOnExit addEndListener={switchSlide}>
-              {banner(2)}
-          </Slide>
-
-        </Box>
-
-<br/>
-        <Grid container alignItems={'center'} justifyContent={'center'}>
-          <Grid xs={10} sm={8} container item alignItems={'center'} justifyContent={'center'}>
-            <Typography variant="h5" component={'h4'} fontSize={'1.9em'} className={montalte.className} color={'#35155D'} fontWeight={700}>
-              GAIA VIỆT NAM
-            </Typography>
-            <Grid item container justifyContent={'center'} alignItems={'center'}>
-              <span className="line_left"></span>
-              <Image width={24} height={24} alt="mini_logo" src={'/favicon/apple-touch-icon.png'} />
-              <span className="line_right"></span>
-            </Grid>
+        <>
+          <Grid container alignItems={'center'} justifyContent={'center'} xs={12} spacing={0}>
+              <video width={0} height={0} sizes="100vw" 
+                    autoPlay playsInline muted loop preload='true' 
+                    style={{zIndex: -99, 
+                            width: 'auto', height: '80vh',
+                            padding: '0 auto', margin: "0 4px"
+                    }}>
+                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
+              </video>
           </Grid>
 
-          <br />
+          <Grid container alignItems={'center'} justifyContent={'center'} xs={12} spacing={0}
+              style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
+              }}>
+              <Image width={0} height={0} sizes="100vw" src={'/banner/banner-home-5_1.png'} alt='banner-home'
+                style={{width: 'auto', height: '60vh', zIndex: -99}} /> 
 
-          <Grid xs={10} sm={8} container item wrap="nowrap" alignItems={'center'} justifyContent={'center'} marginTop={2}>
-            <Typography variant="p" textAlign={'center'} component={'h4'} className={mont.className} fontSize={'1.2em'} fontWeight={500} color={'rgba(97, 103, 122, 0.6)'}>
-              Mỹ phẩm hàng đầu Việt Nam Mỹ phẩm hàng đầu Việt Nam Mỹ phẩm hàng đầu Việt Nam Mỹ phẩm hàng đầu Việt Nam chăm sóc làn da chuyên nghiệp.
-            </Typography>
+              <Box
+                style={{position: 'relative', top: '-52vh', zIndex: 99}}  
+              >
+                <p style={{textAlign: 'center', color: '#777',
+                    fontSize: '0.9em', fontWeight: 400
+                }}>
+                  VÌ SAO CHỌN
+                </p>
+                <br/>
+                <h4 style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                    fontSize: '1.3em', fontWeight: 300
+                }}>
+                  SẢN PHẨM GỐC SINH HỌC CỦA DERMAGENETIC
+                </h4>
+                <br/>
+                <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                    fontSize: '0.9em'
+                }}>
+                  Tại Dermagenic, chúng tôi kết hợp khoa học với việc bảo tồn và tăng cường các cơ chế sinh lý - hai lực lượng dường như đối lập nhau. Môi trường mô phỏng sinh học được tạo ra kết hợp và góp phần tạo ra sự cân bằng năng lượng tế bào để mang lại kết quả rõ ràng!
+                </p>
+                <br/>
+                <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                    fontSize: '0.9em'
+                }}>
+                  Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
+                </p>
+                <br/>
+                <Grid container item justifyContent={'center'}>
+                  <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                      fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
+                      padding: '0 auto'}}>
+                    Tìm hiểu thêm về chúng tôi
+                  </Link>
+                </Grid>
+              </Box>
           </Grid>
+        
+        </>
+      )
 
-          <Grid xs={11} sm={6} container item wrap="nowrap" alignItems={'center'} justifyContent={'center'} marginTop={4}>
-            {bannerSm()}
-
-          </Grid>
-        </Grid>
-
-        <style jsx>{`
-          .line_left {
-            border: rgba(97, 103, 122, 0.8) solid 2px;
-            background-color: rgba(97, 103, 122, 0.8);
-            width: calc(24vw + 20px);
-            height: 4px;
-            display: inline-block;
-            border-radius: 10px 0 0 10px;
-          }
-          .line_right {
-            border: rgba(97, 103, 122, 0.8) solid 2px;
-            background-color: rgba(97, 103, 122, 0.8);
-            width: calc(24vw + 20px);
-            height: 4px;
-            display: inline-block;
-            border-radius: 0 10px 10px 0;
-          }
-        `}
-        </style>
-      
-    </>
-  )
 }
+
+
+
+
+
+
