@@ -65,7 +65,7 @@ export default function HomeBrowserView() {
         </Grid>
       </Grid>
 
-      <Grid container alignItems={'center'} justifyContent={'center'} lg={12} spacing={0}
+      <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
           style={{position: 'relative', top: "calc(-150px)",
           }}>
             <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'

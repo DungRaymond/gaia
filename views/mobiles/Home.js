@@ -47,10 +47,8 @@ export default function HomeMobileView() {
             </Box> */}
 
             <video autoPlay playsInline muted loop preload='true' 
-                    style={{zIndex: -99, 
-                            width: 'auto', height: '80vh',
-                            padding: '0 auto', margin: "0 4px"
-                    }}>
+                    style={{width: 'auto', height: '80vh',
+                      }}>
                 <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
               </video>
           </Grid>
@@ -67,13 +65,8 @@ export default function HomeMobileView() {
                   zIndex: -99
               }}>
               </Box> */}
-                <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
-                  style={{width: 'auto', height: '60vh', zIndex: -99}}/>
-
-              {/* <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
-                style={{width: 'auto', height: '60vh', zIndex: -99}} />  */}
               <Box
-                style={{position: 'relative', top: '-52vh', zIndex: 99}}  
+                style={{position: 'relative', zIndex: 99}}  
               >
                 <p style={{textAlign: 'center', color: '#777',
                     fontSize: '0.9em', fontWeight: 400
@@ -107,6 +100,11 @@ export default function HomeMobileView() {
                   </Link>
                 </Grid>
               </Box>
+                <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
+                  style={{width: 'auto', height: '70vh', zIndex: -99,
+                      position: 'relative', top: '-60vh'
+                  }}/>
+
           </Grid>
         
         </>
