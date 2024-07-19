@@ -28,21 +28,22 @@ export default function HomeMobileView() {
 
     return (
         <>
-          <Grid container alignItems={'center'} justifyContent={'center'} xs={12} spacing={0}>
+          <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
               <video width={0} height={0} sizes="100vw" 
                     autoPlay playsInline muted loop preload='true' 
                     style={{zIndex: -99, 
                             width: 'auto', height: '80vh',
                             padding: '0 auto', margin: "0 4px"
                     }}>
-                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
+                {/* <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' /> */}
+                <source src='/video1_webm.webm' type='video/mp4' />
               </video>
           </Grid>
 
-          <Grid container alignItems={'center'} justifyContent={'center'} xs={12} spacing={0}
+          <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
               style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
               }}>
-              <Image width={0} height={0} sizes="100vw" src={'/banner/banner-home-5_1.png'} alt='banner-home'
+              <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
                 style={{width: 'auto', height: '60vh', zIndex: -99}} /> 
 
               <Box
@@ -76,7 +77,7 @@ export default function HomeMobileView() {
                   <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
                       fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
                       padding: '0 auto'}}>
-                    Tìm hiểu thêm về chúng tôi
+                    Hiểu thêm về chúng tôi
                   </Link>
                 </Grid>
               </Box>
