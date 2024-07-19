@@ -43,7 +43,7 @@ export default function HomeMobileView() {
           <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
               style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
               }}>
-              <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
+              <Image fill sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
                 style={{width: 'auto', height: '60vh', zIndex: -99}} /> 
 
               <Box
