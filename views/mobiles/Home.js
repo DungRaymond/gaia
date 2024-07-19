@@ -29,22 +29,48 @@ export default function HomeMobileView() {
     return (
         <>
           <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
-              <video width={0} height={0} sizes="100vw" 
-                    autoPlay playsInline muted loop preload='true' 
+            {/* <Box sx={{
+                  width: `calc(99vw)`,
+                  height: `calc(80vh)`,
+                  position: 'relative',
+                  margin: 0,
+                  padding: 0,
+                  zIndex: -99
+            }}>
+              <video width={'auto'} height={'80vh'} sizes='100vw' autoPlay playsInline muted loop preload='true'
+                style={{width: 'auto', height: '80vh',
+                      padding: '0 auto'
+                }}>
+                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
+              </video>
+
+            </Box> */}
+
+            <video autoPlay playsInline muted loop preload='true' 
                     style={{zIndex: -99, 
                             width: 'auto', height: '80vh',
                             padding: '0 auto', margin: "0 4px"
                     }}>
-                {/* <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' /> */}
-                <source src='/video1_webm.webm' type='video/mp4' />
+                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
               </video>
           </Grid>
 
           <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
               style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
               }}>
-              <Image fill sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
-                style={{width: 'auto', height: '60vh', zIndex: -99}} /> 
+              <Box sx={{
+                  width: `calc(99vw)`,
+                  height: `calc(60vh)`,
+                  position: 'relative',
+                  margin: 0,
+                  padding: 0,
+                  zIndex: -99
+              }}>
+                <Image width={0} height={0} sizes="100vw" alt='banner-home' src={'/banner/banner1.png'} 
+                  style={{width: 'auto', height: '60vh', zIndex: -99}}/>
+              </Box>
+              {/* <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
+                style={{width: 'auto', height: '60vh', zIndex: -99}} />  */}
 
               <Box
                 style={{position: 'relative', top: '-52vh', zIndex: 99}}  
