@@ -58,7 +58,7 @@ export default function HomeMobileView() {
           <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
               style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
               }}>
-              <Box sx={{
+              {/* <Box sx={{
                   width: `calc(99vw)`,
                   height: `calc(60vh)`,
                   position: 'relative',
@@ -66,12 +66,12 @@ export default function HomeMobileView() {
                   padding: 0,
                   zIndex: -99
               }}>
-                <Image width={0} height={0} sizes="100vw" alt='banner-home' src={'/banner/banner1.png'} 
+              </Box> */}
+                <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
                   style={{width: 'auto', height: '60vh', zIndex: -99}}/>
-              </Box>
+
               {/* <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
                 style={{width: 'auto', height: '60vh', zIndex: -99}} />  */}
-
               <Box
                 style={{position: 'relative', top: '-52vh', zIndex: 99}}  
               >
