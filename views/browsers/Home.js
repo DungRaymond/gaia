@@ -7,7 +7,7 @@ export default function HomeBrowserView() {
   const matches = useMediaQuery('(max-width: 1460px)')
   return (
     <>
-      <Grid container alignItems={'center'} justifyContent={'center'} lg={12} spacing={0}>
+      <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
         <video width={0} height={0} sizes="100vw" 
               autoPlay playsInline muted loop preload='true' 
               style={{zIndex: -99, 
@@ -35,7 +35,7 @@ export default function HomeBrowserView() {
       </Grid>
       
       <Grid container alignItems={'center'} justifyContent={'center'} 
-        direction={'row'} lg={11} md={11} spacing={0}
+        direction={'row'} spacing={0}
         style={{backgroundColor: '#fff', padding: "calc(2vw - 6px) 0",
           position: 'relative', top: -116,
           zIndex: 10, fontSize: "calc(2vw - 10px)"

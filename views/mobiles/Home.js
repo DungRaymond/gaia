@@ -5,6 +5,7 @@ import { Montserrat } from "next/font/google";
 import { Montserrat_Alternates } from "next/font/google";
 import { useRouter } from 'next/router'
 import Link from "next/link";
+import useMediaQuery from "@mui/material/useMediaQuery";
 
 const mont = Montserrat({
   subsets: ['latin'],
@@ -25,6 +26,7 @@ export default function HomeMobileView() {
     '/banner/banner3.jpg'
   ]
   const containerRef = useRef(null);
+  const mbScreenMatch = useMediaQuery('(max-width: 432px)', {defaultMatches: true})
 
     return (
         <>
@@ -65,8 +67,14 @@ export default function HomeMobileView() {
                   zIndex: -99
               }}>
               </Box> */}
+              <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
+                  style={{width: 'auto', height: mbScreenMatch?'500px':'600px', zIndex: -99,
+                      position: 'relative', 
+                  }}/>
               <Box
-                style={{position: 'relative', zIndex: 99}}  
+                style={{position: 'relative', zIndex: 99,
+                    top: mbScreenMatch?'-430px':'-400px'
+                }}  
               >
                 <p style={{textAlign: 'center', color: '#777',
                     fontSize: '0.9em', fontWeight: 400
@@ -100,10 +108,7 @@ export default function HomeMobileView() {
                   </Link>
                 </Grid>
               </Box>
-                <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
-                  style={{width: 'auto', height: '70vh', zIndex: -99,
-                      position: 'relative', top: '-60vh'
-                  }}/>
+                
 
           </Grid>
         

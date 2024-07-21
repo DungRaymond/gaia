@@ -23,19 +23,9 @@ export default function FooterMobileView(_font) {
       <br/>
       <Grid container direction="column" marginLeft={1}>
         <Grid item sm={12}>
-          <Box sx={{
-            width: `calc(34vw)`,
-            height: `13vw`,
-            position: 'relative',
-            display: 'flex',
-            overflow: 'hidden',
-            justifyContent: 'center',
-            padding: 0,
-            margin: 0
-          }}>
-
-            <Image alt="logo" src="/gaia-mono.png" fill />
-          </Box>
+          <img alt="logo" src="/gaia-mono.png" style={{
+              width: '40vw', height: 'auto'
+          }}  />
         </Grid>
 
 
