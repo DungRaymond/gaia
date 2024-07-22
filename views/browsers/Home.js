@@ -4,7 +4,7 @@ import { Grid, Typography } from "@mui/material"
 import useMediaQuery from '@mui/material/useMediaQuery';
 
 export default function HomeBrowserView() {
-  const matches = useMediaQuery('(max-width: 1460px)')
+  const dtWidthMatches = useMediaQuery('(max-width: 560px)', {defaultMatches: false})
   return (
     <>
       <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
@@ -34,24 +34,24 @@ export default function HomeBrowserView() {
         </p>
       </Grid>
       
-      <Grid container alignItems={'center'} justifyContent={'center'} 
+      <Grid container alignItems={'center'} justifyContent={'space-between'} 
         direction={'row'} spacing={0}
         style={{backgroundColor: '#fff', padding: "calc(2vw - 6px) 0",
           position: 'relative', top: -116,
-          zIndex: 10, fontSize: "calc(2vw - 10px)"
+          zIndex: 10, fontSize: !dtWidthMatches? "calc(2vw - 12px)" : 'calc(1em + 1vw)'
         }}>
         <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon1' src={'/1-3.png'} width={0} height={0} sizes='100vw'
                 style={{zIndex: -99, 
-                  width: 'calc(2vw + 20px)', height: 'auto',
-                  padding: '0 auto'
+                  width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto',
+                  padding: '0 auto', marginLeft: 0
                   }}/>
           <p>CHỐNG LÃO HOÁ HIỆU QUẢ HƠN</p>
         </Grid>
         <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon2' src={'/2-2.png'} width={0} height={0} sizes="100vw" 
                 style={{zIndex: -99, 
-                  width: 'calc(2vw + 20px)', height: 'auto',
+                  width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto',
                   padding: '0 auto'
                   }}/>
           <p>TĂNG CƯỜNG CHỨC NĂNG TẾ BÀO DA</p>
@@ -59,7 +59,7 @@ export default function HomeBrowserView() {
         <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon3' src={'/3-2.png'} width={0} height={0} sizes='100vw'
                 style={{zIndex: -99, 
-                  width: 'calc(2vw + 20px)', height: 'auto'
+                  width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto'
                   }} />
           <p>NGHIÊN CỨU KHOA HỌC CHUYÊN SÂU</p>
         </Grid>
