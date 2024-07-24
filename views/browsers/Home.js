@@ -20,16 +20,16 @@ export default function HomeBrowserView() {
         {/* <div width={1549} height={748} style={{position: 'relative', zIndex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
             
         </div> */}
-        <Box>
+        <Box style={{position: 'relative', zIndex: 99,
+              top: 'calc(-50vh)'
+        }}>
           <p style={{position: 'relative', display: 'block', textAlign: 'center',
-              top: '-72vh', left: '0', fontSize: '1.2em',
-              color: 'rgba(200,200,200,0.8)', fontWeight: 300}}>
+              fontSize: '1.2em', color: 'rgba(0,0,0,0.6)', fontWeight: 300}}>
             DERMAGENETIC VIETNAM
           </p>
 
           <p style={{position: 'relative', display: 'block', textAlign: 'center',
-              top: '-72vh', left: '0', fontSize: '2em',
-              color: 'rgba(0,0,0,0.6)'}}>
+             fontSize: '2em', color: 'rgba(0,0,0,0.8)'}}>
             Hồi phục sức khoẻ làn da
           </p>
 
