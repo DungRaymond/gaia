@@ -1,10 +1,11 @@
 // import * as React from 'react';
 import Image from 'next/image'
-import { Grid, Typography } from "@mui/material"
+import { Grid, Typography, Box, Link } from "@mui/material"
 import useMediaQuery from '@mui/material/useMediaQuery';
 
 export default function HomeBrowserView() {
   const dtWidthMatches = useMediaQuery('(max-width: 560px)', {defaultMatches: false})
+  const textWidthMatches = useMediaQuery('(max-width: 910px', {defaultMatches: false})
   return (
     <>
       <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
@@ -19,20 +20,22 @@ export default function HomeBrowserView() {
         {/* <div width={1549} height={748} style={{position: 'relative', zIndex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
             
         </div> */}
-        <Grid item alignItems={'center'} justifyContent={'stretch'} lg={12} >
-          <p style={{position: 'relative', display: 'block',
-              top: '-80vh', left: '13vw', fontSize: '1em',
-              color: 'rgba(0,0,0,0.7)', fontWeight: 300}}>
+        <Box>
+          <p style={{position: 'relative', display: 'block', textAlign: 'center',
+              top: '-72vh', left: '0', fontSize: '1.2em',
+              color: 'rgba(200,200,200,0.8)', fontWeight: 300}}>
             DERMAGENETIC VIETNAM
           </p>
 
-        </Grid>
-        <p style={{position: 'relative', display: 'block',
-            top: '-80vh', left: '8vw', fontSize: '2em',
-            color: 'rgba(0,0,0,0.6)'}}>
-          Hồi phục sức khoẻ làn da
-        </p>
-      </Grid>
+          <p style={{position: 'relative', display: 'block', textAlign: 'center',
+              top: '-72vh', left: '0', fontSize: '2em',
+              color: 'rgba(0,0,0,0.6)'}}>
+            Hồi phục sức khoẻ làn da
+          </p>
+
+        </Box>
+
+    </Grid>
       
       <Grid container alignItems={'center'} justifyContent={'space-between'} 
         direction={'row'} spacing={0}
@@ -70,6 +73,43 @@ export default function HomeBrowserView() {
           }}>
             <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
               style={{width: '99%', height: 'auto'}} /> 
+            <Box
+              style={{position: 'relative', zIndex: 99,
+                  top: textWidthMatches?'-270px':'calc(-300px - 5vw)'
+              }}  
+            >
+              <p style={{textAlign: 'center', color: '#777',
+                  fontSize: !textWidthMatches? '0.9em' : '0.7em', fontWeight: 400
+              }}>
+                VÌ SAO CHỌN
+              </p>
+              <br/>
+              <h4 style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                  fontSize: !textWidthMatches? '1.3em' : '1.1em', fontWeight: 300
+              }}>
+                SẢN PHẨM GỐC SINH HỌC CỦA DERMAGENETIC
+              </h4>
+              <br/>
+              <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                  fontSize: !textWidthMatches? '0.9em' : '0.7em', width: 600
+              }}>
+                Tại Dermagenic, chúng tôi kết hợp khoa học với việc bảo tồn và tăng cường các cơ chế sinh lý - hai lực lượng dường như đối lập nhau. Môi trường mô phỏng sinh học được tạo ra kết hợp và góp phần tạo ra sự cân bằng năng lượng tế bào để mang lại kết quả rõ ràng!
+              </p>
+              <br/>
+              <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                  fontSize: !textWidthMatches? '0.9em' : '0.7em'
+              }}>
+                Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
+              </p>
+              <br/>
+              <Grid container item justifyContent={'center'}>
+                <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+                    fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
+                    padding: '0 auto'}}>
+                  Hiểu thêm về chúng tôi
+                </Link>
+              </Grid>
+            </Box>
       </Grid>
     </>
   );

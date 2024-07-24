@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-page-custom-font */
 import React from 'react';
 import PropTypes from 'prop-types';
 import { CacheProvider } from '@emotion/react';
@@ -19,6 +20,9 @@ const DynamicMobileHeaderNavbar = dynamic(() => import('@/views/mobiles/Navbar')
   loading: () => <p>Loading...</p>,
 })
 const DynamicMobileFooter = dynamic(() => import('@/views/mobiles/Footer'), {
+  loading: () => <p>Loading footer...</p>,
+})
+const DynamicBrowserFooter = dynamic(() => import('@/views/browsers/Footer'), {
   loading: () => <p>Loading footer...</p>,
 })
 
@@ -76,7 +80,7 @@ function App(props) {
             </header>
             <Component {...pageProps} />
             <footer>
-              <h1>this is footer</h1>
+              <DynamicBrowserFooter />
             </footer>
             <style jsx>
               {`

@@ -26,13 +26,17 @@ export default function NavbarBrowserView() {
       fontSize: "calc(10px + 1vh)",
       fontWeight: 400,
     }}>
-      <Grid item container lg={6} md={8} spacing={0} direction={'row'} alignItems={'center'} justifyContent={'space-between'}>
+      <Grid item container lg={6} md={8} spacing={0} direction={'row'} alignItems={'center'} 
+          justifyContent={'space-between'} style={{fontFamily: 'Source Sans Pro', fontWeight: 600,
+            fontSize: '14px'
+          }}>
         <Image src={'/gaia-mono.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={224} height={56} 
-        style={{objectFit: "contain", marginTop: 14, marginLeft: 0, marginRight: '-24px',fontSize: "calc(2vw - 10px)",}}/>
+        style={{objectFit: "contain", marginTop: 14, marginLeft: 0, marginRight: '-24px',fontSize: "calc(2vw - 10px)"
+        }}/>
         
         <Link href={'/'}              className='nav-link'>Trang chính</Link>
-        <Link href={'/shop'}          className='nav-link'>Mua hàng</Link> 
-        <Link href={'/professional'}  className='nav-link'>Chuyên gia</Link> 
+        <Link href={'/shop'}          className='nav-link'>Shop &#x2C5;</Link> 
+        <Link href={'/professional'}  className='nav-link'>Chuyên gia &#x2C5;</Link> 
         <Link href={'/education'}     className='nav-link'>Tư vấn</Link> 
         <Link href={'/about'}         className='nav-link'>Về chúng tôi</Link> 
       </Grid>

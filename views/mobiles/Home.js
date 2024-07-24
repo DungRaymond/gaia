@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import { Grid, Paper, Slide, Typography, Button, Box } from "@mui/material";
 import Image from 'next/image'
 import { useRef, useState, useCallback } from 'react'
