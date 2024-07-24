@@ -15,7 +15,7 @@ export default function HomeBrowserView() {
                       width: '99%', height: 'auto',
                       padding: '0 auto'
               }}>
-          <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
+          <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video2.mp4' type='video/mp4' />
         </video>
         {/* <div width={1549} height={748} style={{position: 'relative', zIndex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
             

@@ -52,7 +52,7 @@ export default function HomeMobileView() {
             <video autoPlay playsInline muted loop preload='true' 
                     style={{width: 'auto', height: '80vh',
                       }}>
-                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
+                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video2.mp4' type='video/mp4' />
               </video>
           </Grid>
 
