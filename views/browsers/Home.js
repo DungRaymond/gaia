@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 // import * as React from 'react';
 import Image from 'next/image'
 import { Grid, Typography, Box, Link } from "@mui/material"
@@ -21,26 +22,25 @@ export default function HomeBrowserView() {
             
         </div> */}
         <Box style={{position: 'relative', zIndex: 99,
-              top: 'calc(-50vh)'
+              top: 'calc(-50vh)', fontFamily: 'Inter'
         }}>
           <p style={{position: 'relative', display: 'block', textAlign: 'center',
-              fontSize: '1.2em', color: 'rgba(0,0,0,0.6)', fontWeight: 300}}>
+              fontSize: '16px', color: '#fdfdfd', fontWeight: 300}}>
             DERMAGENETIC VIETNAM
           </p>
 
           <p style={{position: 'relative', display: 'block', textAlign: 'center',
-             fontSize: '2em', color: 'rgba(0,0,0,0.8)'}}>
+             fontSize: '34px', color: '#fdfdfd'}}>
             Hồi phục sức khoẻ làn da
           </p>
 
         </Box>
-
-    </Grid>
+      </Grid>
       
       <Grid container alignItems={'center'} justifyContent={'space-between'} 
         direction={'row'} spacing={0}
         style={{backgroundColor: '#fff', padding: "calc(2vw - 6px) 0",
-          position: 'relative', top: -116,
+          position: 'relative', top: -116, fontFamily: 'Noto Sans' ,
           zIndex: 10, fontSize: !dtWidthMatches? "calc(2vw - 12px)" : 'calc(1em + 1vw)'
         }}>
         <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
@@ -68,49 +68,77 @@ export default function HomeBrowserView() {
         </Grid>
       </Grid>
 
-      <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
+      <Grid container alignItems={'center'} justifyContent={'center'} spacing={0} id='banner1'
           style={{position: 'relative', top: "calc(-150px)",
           }}>
-            <Image width={0} height={0} sizes="100vw" src={'/banner/banner1.png'} alt='banner-home'
+            <img src={'/banner/banner1.png'} alt='banner-home'
               style={{width: '99%', height: 'auto'}} /> 
-            <Box
-              style={{position: 'relative', zIndex: 99,
+            <Box style={{position: 'relative', zIndex: 99,
                   top: textWidthMatches?'-270px':'calc(-300px - 5vw)'
               }}  
             >
-              <p style={{textAlign: 'center', color: '#777',
+              <p style={{textAlign: 'center', color: '#777', fontFamily: 'Source Sans Pro',
                   fontSize: !textWidthMatches? '0.9em' : '0.7em', fontWeight: 400
               }}>
                 VÌ SAO CHỌN
               </p>
               <br/>
-              <h4 style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
-                  fontSize: !textWidthMatches? '1.3em' : '1.1em', fontWeight: 300
+              <h4 style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'], color: 'rgba(0,0,0,0.87)',
+                  fontSize: !textWidthMatches? '1.3em' : '1.1em', fontWeight: 300, fontFamily: 'Inter'
               }}>
-                SẢN PHẨM GỐC SINH HỌC CỦA DERMAGENETIC
+                SẢN PHẨM GỐC SINH HỌC DERMAGENETIC
               </h4>
               <br/>
-              <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+              <p style={{textAlign: 'center', fontFamily: 'Source Sans Pro', color: 'rgba(0,0,0,0.87)',
                   fontSize: !textWidthMatches? '0.9em' : '0.7em', width: 600
               }}>
                 Tại Dermagenic, chúng tôi kết hợp khoa học với việc bảo tồn và tăng cường các cơ chế sinh lý - hai lực lượng dường như đối lập nhau. Môi trường mô phỏng sinh học được tạo ra kết hợp và góp phần tạo ra sự cân bằng năng lượng tế bào để mang lại kết quả rõ ràng!
               </p>
               <br/>
-              <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+              <p style={{textAlign: 'center', fontFamily: 'Source Sans Pro', color: 'rgba(0,0,0,0.87)',
                   fontSize: !textWidthMatches? '0.9em' : '0.7em'
               }}>
                 Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
               </p>
               <br/>
-              <Grid container item justifyContent={'center'}>
-                <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
+              <Grid container item justifyContent={'center'} id='hieuthem'>
+                <Link href="/about" style={{textAlign: 'center', fontFamily: ["Source Sans Pro", 'Arial', 'Helvetica', 'sans-serif'],
                     fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
-                    padding: '0 auto'}}>
-                  Hiểu thêm về chúng tôi
+                    padding: '0 auto', textDecoration: 'none', color: '#000', lineHeight: '14px'}}>
+                  Hiểu thêm
                 </Link>
               </Grid>
             </Box>
+
+      </Grid>
+
+      {/* SHELF ITEMS */}
+      <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
+        <Grid item sx={12} lg={12} md={12}>
+          <Box>
+            <p style={{textAlign: 'center', fontFamily: 'Source Sans Pro', fontSize: 14}} >
+              SẢN PHẨM GỐC SINH HỌC
+            </p>
+            <p style={{textAlign: 'center', fontFamily: 'Inter', fontSize: 26}} >
+              BÁN CHẠY NHẤT
+            </p>
+
+          </Box>
+          
+
+        </Grid>
+          <Grid item md={4}>
+            <HomeShelfItem />
+          </Grid>
       </Grid>
     </>
   );
+}
+
+function HomeShelfItem() {
+  return(
+    <>
+
+    </>
+  )
 }
