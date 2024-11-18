@@ -67,7 +67,7 @@ export default function FooterMobileView(_font) {
 
             </MailIcon>
             <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.8em'} paddingLeft={'8px'} fontWeight={300} className={montserrat.className}>
-              Email: info@gaiacosizeetics.vn
+              Email: info@gaiacosmetics.vn
             </Typography>
           </Grid>
         </Grid>
