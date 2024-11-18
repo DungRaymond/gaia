@@ -41,18 +41,10 @@ export default function HomeMobileView() {
               </video>
           </Grid>
 
-          <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}
-              style={{position: 'relative', padding: '0 8px', overflow: 'hidden'
+          <Grid container alignItems={'center'} justifyContent={'center'}
+              style={{position: '', padding: '0 14px', overflow: 'hidden', height: mbScreenMatch?'500px':'600px'
               }}>
-              {/* <Box sx={{
-                  width: `calc(99vw)`,
-                  height: `calc(60vh)`,
-                  position: 'relative',
-                  margin: 0,
-                  padding: 0,
-                  zIndex: -99
-              }}>
-              </Box> */}
+
               <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
                   style={{width: 'auto', height: mbScreenMatch?'500px':'600px', zIndex: -99,
                       position: 'relative', 
@@ -72,7 +64,7 @@ export default function HomeMobileView() {
                 <h4 style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
                     fontSize: '1.3em', fontWeight: 300
                 }}>
-                  SẢN PHẨM GỐC SINH HỌC CỦA DERMAGENETIC
+                  SẢN PHẨM BIOMIMETIC CỦA DERMAGENETIC
                 </h4>
                 <br/>
                 <p style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
@@ -87,7 +79,7 @@ export default function HomeMobileView() {
                   Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
                 </p>
                
-                <Grid container item justifyContent={'center'} style={{marginTop: 10}}>
+                <Grid container justifyContent={'center'} style={{marginTop: 10}}>
                   <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
                       fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
                       padding: '0 auto'}}>
@@ -95,10 +87,201 @@ export default function HomeMobileView() {
                   </Link>
                 </Grid>
               </Box>
-                
-
           </Grid>
+
+
+
+{/*  list sản Phẩm */}
+
         
+        <Grid container alignItems={'center'} alignContent={'center'} justifyContent={'center'} marginTop={8} marginBottom={10}>
+          <Grid size={12}>
+            <p style={{textAlign: 'center', color: '#000',
+                    fontSize: '0.9em', fontWeight: 400,
+                    fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                }}>
+                  SẢN PHẨM BIOMIMETIC
+            </p>
+          </Grid>
+         
+          <Grid size={12}>
+            <p style={{textAlign: 'center', color: '#000',
+                    fontSize: '1.8em', fontWeight: 500,
+                    fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                }}>
+                  BÁN CHẠY NHẤT
+            </p>
+          </Grid>
+        </Grid>
+
+
+        <Grid container alignItems={'center'} justifyContent={'center'} marginBottom={16}>
+          <Grid size={5.5}>
+            <button onClick={(e) => {
+              e.preventDefault();
+              router.push('/products/botanical')
+            }}>
+
+              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Botanical-460x690.jpg'
+                style={{ maxWidth: "100%" }}/>
+
+            </button>
+              <p style={{textAlign: 'start', color: '#000',
+                      fontSize: '15px', fontWeight: 500,
+                      fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                }}>
+                  Bọt Rửa Rặt Botanical
+              </p>
+          </Grid>
+          <Grid size={5.5}>
+          <button onClick={(e) => {
+              e.preventDefault();
+              router.push('/products/daily')
+            }}>
+              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Daily_1-460x690.jpg'
+                style={{ maxWidth: "100%" }} zIndex='-99' />
+          </button>
+                <p style={{textAlign: 'center', color: '#000',
+                        fontSize: '15px', fontWeight: 500,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                    Daily Microexfoliant AM-PM
+                </p>
+          </Grid>
+          <Grid size={5.5}>
+          <button onClick={(e) => {
+              e.preventDefault();
+              router.push('/products/nzyme')
+            }}>
+
+              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Nzyme_1-460x690.jpg'
+                style={{ maxWidth: "100%" }}/>
+
+            </button>
+                <p style={{textAlign: 'center', color: '#000',
+                        fontSize: '15px', fontWeight: 500,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                    Tinh Chất Nzyme 
+                </p>
+          </Grid>
+          <Grid size={5.5}>
+          <button onClick={(e) => {
+              e.preventDefault();
+              router.push('/products/botolift')
+            }}>
+              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993388/gaia/shelf-small/Botolift_1-460x690.jpg'
+                style={{ maxWidth: "100%" }}/>
+          </button>
+                <p style={{textAlign: 'center', color: '#000',
+                        fontSize: '15px', fontWeight: 500,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                    Kem Botolift AM-PM
+                </p>
+          </Grid>
+        </Grid>
+        
+        <Grid container alignItems={'center'} justifyContent={'center'} marginBottom={16}>
+
+          <Grid fontSize={11.5}>
+            <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1731924710/gaia/shelf-small/banner_vit-c_png-1-800x800.png'
+                style={{ maxWidth: "100%" }}/>
+                
+          </Grid>
+         
+          <Grid size={11.5}>
+            <p style={{textAlign: 'start', color: '#000',
+                      fontSize: '16px', fontWeight: 400,
+                      fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                    INSIDE OUR
+              </p>
+            <p style={{textAlign: 'start', color: '#000',
+                    fontSize: '24px', fontWeight: 400,
+                    fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                }}>
+                  VITAMIN C RANGE
+            </p>
+
+            <br/>
+
+            <p style={{textAlign: 'start', color: '#000',
+                        fontSize: '12px', fontWeight: 500,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                Vitamin C is our ally against free radicals, created by exogenous factors that cause premature aging. But every skin type has its own unique needs. 
+                    
+            </p>
+            <br/>
+            <p style={{textAlign: 'start', color: '#000',
+                        fontSize: '12px', fontWeight: 500,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                  }}>
+                
+                At Dermagenetic we have developed different forms of vitamin C to meet the needs of each one of you individually and to get maximum antioxidation and effect.
+                    
+            </p>
+            <br/>
+            <hr/>
+            <br/>
+            <br/>
+          </Grid>
+
+          <Grid size={11.5}>
+              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1731924718/gaia/shelf-small/banner_vit-a_png-800x800.png'
+            style={{ maxWidth: "100%" }}/>
+          </Grid>
+          <Grid size={11.5}>
+                <p style={{textAlign: 'end', color: '#000',
+                          fontSize: '16px', fontWeight: 400,
+                          fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                      }}>
+                        INSIDE OUR
+                </p>
+                <p style={{textAlign: 'end', color: '#000',
+                        fontSize: '24px', fontWeight: 400,
+                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                    }}>
+                      VITAMIN A
+                </p>
+
+                <br/>
+
+                <p style={{textAlign: 'end', color: '#000',
+                            fontSize: '12px', fontWeight: 500,
+                            fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                      }}>
+                    Retinol (vitamin A) is one of the most well-known and essential active antiaging ingredients. Especially necessary because it has the ability to treat a number of problems related to the cellular health of the skin, such as fine lines, wrinkles, blemishes, uneven tone and dullness.
+                </p>
+                <br/>
+                <p style={{textAlign: 'center', color: '#000',
+                            fontSize: '12px', fontWeight: 500,
+                            fontFamily: ['Inter', 'Helvetica', 'sans-serif']
+                      }}>
+                  At Dermagenetic we have developed different skin care products with vitamin A that stimulate the production of new skin cells and improve skin health. They restore the barrier and thickness of the epidermis and protect the skin from future problems.
+                </p>
+                <br/>
+                <hr/>
+                <br/>
+                <br/>
+          </Grid>
+
+        </Grid>
+
+        <style jsx>{`
+      
+          button {
+            outline: none;
+            background-color: transparent;
+            border: none;
+            color: #35155D;
+            display: flex;
+            justify-self: center;
+          }
+
+        `}
+        </style>
         </>
       )
 
