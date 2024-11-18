@@ -209,7 +209,7 @@ export default function HomeMobileView() {
                         fontSize: '12px', fontWeight: 500,
                         fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                   }}>
-                Vitamin C is our ally against free radicals, created by exogenous factors that cause premature aging. But every skin type has its own unique needs. 
+                Vitamin C là đồng minh của chúng ta chống lại các gốc tự do, được tạo ra bởi các yếu tố ngoại sinh gây lão hóa sớm. Nhưng mỗi loại da có nhu cầu riêng.
                     
             </p>
             <br/>
@@ -218,7 +218,7 @@ export default function HomeMobileView() {
                         fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                   }}>
                 
-                At Dermagenetic we have developed different forms of vitamin C to meet the needs of each one of you individually and to get maximum antioxidation and effect.
+                Tại Dermagenetic, chúng tôi đã phát triển nhiều dạng vitamin C khác nhau để đáp ứng nhu cầu của từng người và đạt hiệu quả chống oxy hóa tối đa.
                     
             </p>
             <br/>
@@ -251,14 +251,14 @@ export default function HomeMobileView() {
                             fontSize: '12px', fontWeight: 500,
                             fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                       }}>
-                    Retinol (vitamin A) is one of the most well-known and essential active antiaging ingredients. Especially necessary because it has the ability to treat a number of problems related to the cellular health of the skin, such as fine lines, wrinkles, blemishes, uneven tone and dullness.
+                    Retinol (vitamin A) là một trong những thành phần chống lão hóa hoạt động nổi tiếng và thiết yếu nhất. Đặc biệt cần thiết vì nó có khả năng điều trị một số vấn đề liên quan đến sức khỏe tế bào của da, chẳng hạn như nếp nhăn, vết nhăn, vết thâm, tông màu không đồng đều và xỉn màu.
                 </p>
                 <br/>
                 <p style={{textAlign: 'center', color: '#000',
                             fontSize: '12px', fontWeight: 500,
                             fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                       }}>
-                  At Dermagenetic we have developed different skin care products with vitamin A that stimulate the production of new skin cells and improve skin health. They restore the barrier and thickness of the epidermis and protect the skin from future problems.
+                  Tại Dermagenetic, chúng tôi đã phát triển các sản phẩm chăm sóc da khác nhau với vitamin A giúp kích thích sản xuất tế bào da mới và cải thiện sức khỏe làn da. Chúng phục hồi hàng rào và độ dày của lớp biểu bì và bảo vệ da khỏi các vấn đề trong tương lai.
                 </p>
                 <br/>
                 <hr/>
