@@ -54,7 +54,6 @@ export default function HomeMobileView() {
                     top: mbScreenMatch?'-430px':'-400px'
                 }}  
               >
-                <br/>
                 <p style={{textAlign: 'center', color: '#777',
                     fontSize: '0.9em', fontWeight: 400
                 }}>
