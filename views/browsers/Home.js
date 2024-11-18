@@ -1,7 +1,8 @@
 /* eslint-disable @next/next/no-img-element */
 // import * as React from 'react';
 import Image from 'next/image'
-import { Grid, Typography, Box, Link } from "@mui/material"
+import { Typography, Box, Link } from "@mui/material"
+import Grid from "@mui/material/Grid2"
 import useMediaQuery from '@mui/material/useMediaQuery';
 
 export default function HomeBrowserView() {

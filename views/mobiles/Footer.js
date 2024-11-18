@@ -1,4 +1,5 @@
-import { Box, Grid, Typography } from "@mui/material";
+import { Box, Typography } from "@mui/material";
+import Grid from "@mui/material/Grid2"
 import Image from "next/image"
 import { Montserrat } from 'next/font/google'
 import { Nunito } from 'next/font/google'
@@ -13,24 +14,25 @@ const montserrat = Montserrat({
 })
 const nunito = Nunito({
   subsets: ['latin'],
-  display: 'swap'
+  display: 'swap',
 })
 
 export default function FooterMobileView(_font) {
   const router = useRouter()
   return (
-    <>
+    <div>
       <br/>
-      <Grid container direction="column" marginLeft={1}>
-        <Grid item sm={12}>
-          <img alt="logo" src="/gaia-mono.png" style={{
-              width: '40vw', height: 'auto'
+      <Grid container direction="column" bgcolor={'#444'} paddingLeft={'8px'}>
+        <Grid sm={12}>
+          <img alt="logo" src="/gaia-white.png" style={{
+              width: '200px', height: 'auto',
+              paddingTop: '12px'
           }}  />
         </Grid>
 
 
-        <Grid container item sm={12} alignItems={'flex-start'} direction={'column'} justifyContent={'center'} marginTop={2}>
-          <Grid item sm={5} marginLeft={'2px'}>
+        <Grid container sm={12} alignItems={'flex-start'} direction={'column'} justifyContent={'center'} color='#ccd2e8' marginTop={2}>
+          <Grid item sm={5} marginLeft={'2px'} color='#ccd2e8'>
             <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.9em'} fontWeight={700} className={nunito.className}>
               THÔNG TIN CÔNG TY
             </Typography>
@@ -42,7 +44,7 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container item sm={8} alignItems={'center'} marginLeft={''} marginTop={2}>
+          <Grid container sm={8} alignItems={'center'} marginLeft={''} marginTop={2}>
             <FactoryIcon sx={{fontSize: '1em'}}>
               
             </FactoryIcon>
@@ -51,7 +53,7 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container item sm={4} alignItems={'center'} marginLeft={''} marginTop={1}>
+          <Grid container sm={4} alignItems={'center'} marginLeft={''} marginTop={1}>
             <PhoneIcon sx={{fontSize: '1em'}}>
               
             </PhoneIcon>
@@ -60,7 +62,7 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container item sm={5} alignItems={'center'} marginLeft={''} marginTop={1}>
+          <Grid container sm={5} alignItems={'center'} marginLeft={''} marginTop={1}>
             <MailIcon sx={{fontSize: '1em'}}>
 
             </MailIcon>
@@ -72,12 +74,12 @@ export default function FooterMobileView(_font) {
 
         <br/>
 
-        <Grid item sm={5} marginLeft={'2px'}>
+        <Grid sm={5} marginLeft={'2px'} color='#ccd2e8'>
           <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.95em'} fontWeight={700} className={nunito.className}>
             CHÍNH SÁCH
           </Typography>
         </Grid>
-        <Grid item sm={5} marginLeft={'2px'}>
+        <Grid sm={5} marginLeft={'2px'}>
           <FtButton href='policy/deliver' router={router}>
           <span className={nunito.className}>
               CHÍNH SÁCH giao hàng
@@ -85,7 +87,7 @@ export default function FooterMobileView(_font) {
             </span>
           </FtButton>
         </Grid>
-        <Grid item sm={5} marginLeft={'2px'}>
+        <Grid sm={5} marginLeft={'2px'}>
           <FtButton href='policy/payment' router={router}>
             <span className={nunito.className}>
               CHÍNH SÁCH THANH TOÁN
@@ -94,7 +96,7 @@ export default function FooterMobileView(_font) {
 
           </FtButton>
         </Grid>
-        <Grid item sm={5} marginLeft={'2px'}>
+        <Grid sm={5} marginLeft={'2px'}>
           <FtButton href='policy/purchase' router={router}>
             <span className={nunito.className}>
               CHÍNH SÁCH mua hàng
@@ -102,7 +104,7 @@ export default function FooterMobileView(_font) {
             </span>
           </FtButton>
         </Grid>
-        <Grid item sm={5} marginLeft={'2px'}>
+        <Grid sm={5} marginLeft={'2px'}>
           <FtButton href='policy/security' router={router}>
             <span className={nunito.className}>
               CHÍNH SÁCH bảo mật
@@ -113,7 +115,7 @@ export default function FooterMobileView(_font) {
       </Grid>
       <br/>
       <br/>
-    </>
+    </div>
   )
 }
 
@@ -128,7 +130,7 @@ function FtButton (props) {
       {props.children}
       <style jsx>{`
         .ft_btn {
-          color: rgba(97, 103, 122, 0.9);
+          color: #ccd2e8;
           font-size: 0.9rem;
           background-color: transparent;
           outline: none;

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import { Grid } from "@mui/material"
+import Grid from "@mui/material/Grid2"
 import MenuIcon from '@mui/icons-material/Menu';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCart';
 import Image from 'next/image';
@@ -38,11 +38,14 @@ export default function NavbarMobileView() {
 
   return(
     <>
-      <Grid container spacing={0} alignContent={"center"} alignItems="center" justifyContent="space-between" sx={{
-        marginTop: '3px'
-      }}>
-    
-        <Grid container item xs={1} justifyContent={"center"} >
+      <Grid container alignContent={"center"} alignItems="center" justifyContent="space-between"
+        sx={{
+          padding: '6px 0px',
+          // bgcolor: '#ada399'
+        }}
+      >
+      
+        <Grid container size={1} justifyContent={"center"} >
           <button onClick={(e) => {
             e.preventDefault();
             handleOpen();
@@ -105,23 +108,27 @@ export default function NavbarMobileView() {
         </Grid>
 
 
-        <Grid container item spacing={0} xs={2} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'flex-end'}
+        <Grid container size={10} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'center'}
             sx={{}} >
-          {/* <Grid item  */}
           <button onClick={(e) => {
             e.preventDefault();
             router.push('/')
           }}>
             
             <Image src={'/gaia-mono.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={0} height={0} 
-                  style={{objectFit: "contain", fontSize: "calc(2vw - 10px)",
-                          width: "36vw", height: 'auto'
+                  style={{objectFit: "contain",
+                          width: "132px", height: 'auto'
                   }}/>
           </button>
         </Grid>
 
+        <Grid size={1}>
 
-        <Grid container item xs={1} justifyContent={"center"}>
+
+        </Grid>
+
+
+        {/* <Grid container item xs={1} justifyContent={"center"}>
           <button onClick={(e) => {
             e.preventDefault();
             router.push('/cart')
@@ -130,7 +137,7 @@ export default function NavbarMobileView() {
 
               </ShoppingCartIcon>
           </button>
-        </Grid>
+        </Grid> */}
 
 
       </Grid>

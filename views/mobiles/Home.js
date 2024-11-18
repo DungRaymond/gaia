@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
-import { Grid, Paper, Slide, Typography, Button, Box } from "@mui/material";
+import { Paper, Slide, Typography, Button, Box } from "@mui/material";
+import Grid from "@mui/material/Grid2"
 import Image from 'next/image'
 import { useRef, useState, useCallback } from 'react'
 import { Montserrat } from "next/font/google";
@@ -31,24 +32,7 @@ export default function HomeMobileView() {
 
     return (
         <>
-          <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
-            {/* <Box sx={{
-                  width: `calc(99vw)`,
-                  height: `calc(80vh)`,
-                  position: 'relative',
-                  margin: 0,
-                  padding: 0,
-                  zIndex: -99
-            }}>
-              <video width={'auto'} height={'80vh'} sizes='100vw' autoPlay playsInline muted loop preload='true'
-                style={{width: 'auto', height: '80vh',
-                      padding: '0 auto'
-                }}>
-                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video1_webm.webm' type='video/mp4' />
-              </video>
-
-            </Box> */}
-
+          <Grid container alignItems={'center'} justifyContent={'center'} marginTop={1}>
             <video autoPlay playsInline muted loop preload='true' 
                     style={{width: 'auto', height: '80vh',
                       }}>
@@ -100,8 +84,8 @@ export default function HomeMobileView() {
                 }}>
                   Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
                 </p>
-                <br/>
-                <Grid container item justifyContent={'center'}>
+               
+                <Grid container item justifyContent={'center'} style={{marginTop: 10}}>
                   <Link href="/about" style={{textAlign: 'center', fontFamily: ['Inter', 'Helvetica', 'sans-serif'],
                       fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
                       padding: '0 auto'}}>
