@@ -20,10 +20,10 @@ const nunito = Nunito({
 export default function FooterMobileView(_font) {
   const router = useRouter()
   return (
-    <div>
+    <div className="footer_css">
       <br/>
-      <Grid container direction="column" bgcolor={'#444'} paddingLeft={'8px'}>
-        <Grid sm={12}>
+      <Grid container direction="column" bgcolor={'#444'} width={'100vw'} height={'100%'}>
+        <Grid size={12}>
           <img alt="logo" src="/gaia-white.png" style={{
               width: '200px', height: 'auto',
               paddingTop: '12px'
@@ -31,20 +31,20 @@ export default function FooterMobileView(_font) {
         </Grid>
 
 
-        <Grid container sm={12} alignItems={'flex-start'} direction={'column'} justifyContent={'center'} color='#ccd2e8' marginTop={2}>
-          <Grid item sm={5} marginLeft={'2px'} color='#ccd2e8'>
+        <Grid container size={12} alignItems={'flex-start'} direction={'column'} justifyContent={'center'} color='#ccd2e8' paddingLeft={'14px'} marginTop={2}>
+          <Grid size={'grow'} marginLeft={'2px'} color='#ccd2e8'>
             <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.9em'} fontWeight={700} className={nunito.className}>
               THÔNG TIN CÔNG TY
             </Typography>
           </Grid>
 
-          <Grid item sm={7} marginLeft={''} marginTop={1}>
+          <Grid size={7} marginLeft={''} marginTop={1}>
             <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.8em'} fontWeight={500} className={montserrat.className}>
               CÔNG TY TNHH GAIA VIỆT NAM.
             </Typography>
           </Grid>
 
-          <Grid container sm={8} alignItems={'center'} marginLeft={''} marginTop={2}>
+          <Grid container size={'grow'} alignItems={'center'} marginLeft={''} marginTop={2}>
             <FactoryIcon sx={{fontSize: '1em'}}>
               
             </FactoryIcon>
@@ -53,7 +53,7 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container sm={4} alignItems={'center'} marginLeft={''} marginTop={1}>
+          <Grid container size={'grow'} alignItems={'center'} marginLeft={''} marginTop={1}>
             <PhoneIcon sx={{fontSize: '1em'}}>
               
             </PhoneIcon>
@@ -62,55 +62,59 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container sm={5} alignItems={'center'} marginLeft={''} marginTop={1}>
+          <Grid container size={'grow'} alignItems={'center'} marginLeft={''} marginTop={1}>
             <MailIcon sx={{fontSize: '1em'}}>
 
             </MailIcon>
             <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.8em'} paddingLeft={'8px'} fontWeight={300} className={montserrat.className}>
-              Email: info@gaiacosmetics.vn
+              Email: info@gaiacosizeetics.vn
             </Typography>
           </Grid>
         </Grid>
 
         <br/>
 
-        <Grid sm={5} marginLeft={'2px'} color='#ccd2e8'>
-          <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.95em'} fontWeight={700} className={nunito.className}>
-            CHÍNH SÁCH
-          </Typography>
-        </Grid>
-        <Grid sm={5} marginLeft={'2px'}>
-          <FtButton href='policy/deliver' router={router}>
-          <span className={nunito.className}>
-              CHÍNH SÁCH giao hàng
-
-            </span>
-          </FtButton>
-        </Grid>
-        <Grid sm={5} marginLeft={'2px'}>
-          <FtButton href='policy/payment' router={router}>
+        
+        <Grid container size={12} alignItems={'flex-start'} direction={'column'} justifyContent={'center'} color='#ccd2e8' paddingLeft={'14px'} marginTop={2}>
+          <Grid size={'grow'} marginLeft={'2px'} color='#ccd2e8' >
+            <Typography id="footer-gaia-title" variant="h6" component="h4" fontSize={'0.95em'} fontWeight={700} className={nunito.className}>
+              CHÍNH SÁCH
+            </Typography>
+          </Grid>
+      
+          <Grid size={'grow'} marginLeft={'2px'}>
+            <FtButton href='policy/deliver' router={router}>
             <span className={nunito.className}>
-              CHÍNH SÁCH THANH TOÁN
+                - CHÍNH SÁCH giao hàng
 
-            </span>
+              </span>
+            </FtButton>
+          </Grid>
+          <Grid size={'grow'} marginLeft={'2px'}>
+            <FtButton href='policy/payment' router={router}>
+              <span className={nunito.className}>
+                - CHÍNH SÁCH THANH TOÁN
 
-          </FtButton>
-        </Grid>
-        <Grid sm={5} marginLeft={'2px'}>
-          <FtButton href='policy/purchase' router={router}>
-            <span className={nunito.className}>
-              CHÍNH SÁCH mua hàng
+              </span>
 
-            </span>
-          </FtButton>
-        </Grid>
-        <Grid sm={5} marginLeft={'2px'}>
-          <FtButton href='policy/security' router={router}>
-            <span className={nunito.className}>
-              CHÍNH SÁCH bảo mật
+            </FtButton>
+          </Grid>
+          <Grid size={'grow'} marginLeft={'2px'} >
+            <FtButton href='policy/purchase' router={router}>
+              <span className={nunito.className}>
+                - CHÍNH SÁCH mua hàng
 
-            </span>
-          </FtButton>
+              </span>
+            </FtButton>
+          </Grid>
+          <Grid size={'grow'} marginLeft={'2px'} >
+            <FtButton href='policy/security' router={router}>
+              <span className={nunito.className}>
+                - CHÍNH SÁCH bảo mật
+
+              </span>
+            </FtButton>
+          </Grid>
         </Grid>
       </Grid>
       <br/>
@@ -129,6 +133,9 @@ function FtButton (props) {
     }}>
       {props.children}
       <style jsx>{`
+      .footer_css {
+        
+      }
         .ft_btn {
           color: #ccd2e8;
           font-size: 0.9rem;

@@ -55,12 +55,11 @@ function App(props) {
               </style>
             </header>
             <Component {...pageProps} />
-            <footer>
-              {/* <DynamicMobileFooter _font={montserrat} /> */}
-              <DynamicMobileFooter />
-            </footer>
           </ThemeProvider>
         </CacheProvider>
+        <footer>
+              <DynamicMobileFooter />
+        </footer>
       </>
     )
   } else {

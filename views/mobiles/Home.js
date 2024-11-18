@@ -34,9 +34,10 @@ export default function HomeMobileView() {
         <>
           <Grid container alignItems={'center'} justifyContent={'center'} marginTop={1}>
             <video autoPlay playsInline muted loop preload='true' 
-                    style={{width: 'auto', height: '80vh',
+                    style={{width: 'calc(100vw - 20px)', height: 'auto',
+                        
                       }}>
-                <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video2.mp4' type='video/mp4' />
+                <source src='https://res.cloudinary.com/da624thia/video/upload/v1731922342/gaia/video2_2.mp4' type='video/mp4' />
               </video>
           </Grid>
 
@@ -61,6 +62,7 @@ export default function HomeMobileView() {
                     top: mbScreenMatch?'-430px':'-400px'
                 }}  
               >
+                <br/>
                 <p style={{textAlign: 'center', color: '#777',
                     fontSize: '0.9em', fontWeight: 400
                 }}>
