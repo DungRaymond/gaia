@@ -14,7 +14,7 @@ const montserrat = Montserrat({
 })
 const nunito = Nunito({
   subsets: ['latin'],
-  display: 'swap',
+  display: 'swap'
 })
 
 export default function FooterMobileView(_font) {
@@ -85,7 +85,7 @@ export default function FooterMobileView(_font) {
           <Grid size={'grow'} marginLeft={'2px'}>
             <FtButton href='policy/deliver' router={router}>
             <span className={nunito.className}>
-                - CHÍNH SÁCH giao hàng
+              •  chính sách giao hàng
 
               </span>
             </FtButton>
@@ -93,7 +93,7 @@ export default function FooterMobileView(_font) {
           <Grid size={'grow'} marginLeft={'2px'}>
             <FtButton href='policy/payment' router={router}>
               <span className={nunito.className}>
-                - CHÍNH SÁCH THANH TOÁN
+                •  chính sách thanh toán
 
               </span>
 
@@ -102,7 +102,7 @@ export default function FooterMobileView(_font) {
           <Grid size={'grow'} marginLeft={'2px'} >
             <FtButton href='policy/purchase' router={router}>
               <span className={nunito.className}>
-                - CHÍNH SÁCH mua hàng
+                •  chính sách mua hàng
 
               </span>
             </FtButton>
@@ -110,7 +110,7 @@ export default function FooterMobileView(_font) {
           <Grid size={'grow'} marginLeft={'2px'} >
             <FtButton href='policy/security' router={router}>
               <span className={nunito.className}>
-                - CHÍNH SÁCH bảo mật
+                •  chính sách bảo mật
 
               </span>
             </FtButton>
