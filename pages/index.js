@@ -17,35 +17,50 @@ const DynamicMobileHome = dynamic(() => import('@/views/mobiles/Home'), {
 
 export default function Home() {
   const matches = useMediaQuery('(max-width: 896px)')
-  if(!matches) {
-    return (
-      <>
-        <Head>
-          <title>Gaia Cosmeceuticals</title>
-          <meta name="description" content="Gaia Cosmeceuticals" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-          <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
-        </Head>
-        <main className={styles.main}>
-          <DynamicBrowserHome/>
-        </main>
-      </>
-    )
-  } else {
-    return (
-      <>
-        <Head>
-          <title>Gaia Cosmeceuticals</title>
-          <meta name="description" content="Gaia Cosmeceuticals" />
-          <meta name="viewport" content="width=device-width, initial-scale=1" />
-          <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
-        </Head>
-        <main>
-          <DynamicMobileHome>
+  // if(!matches) {
+  //   return (
+  //     <>
+  //       <Head>
+  //         <title>Gaia Cosmeceuticals</title>
+  //         <meta name="description" content="Gaia Cosmeceuticals" />
+  //         <meta name="viewport" content="width=device-width, initial-scale=1" />
+  //         <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
+  //       </Head>
+  //       <main className={styles.main}>
+  //         <DynamicBrowserHome/>
+  //       </main>
+  //     </>
+  //   )
+  // } else {
+  //   return (
+  //     <>
+  //       <Head>
+  //         <title>Gaia Cosmeceuticals</title>
+  //         <meta name="description" content="Gaia Cosmeceuticals" />
+  //         <meta name="viewport" content="width=device-width, initial-scale=1" />
+  //         <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
+  //       </Head>
+  //       <main>
+  //         <DynamicMobileHome>
             
-          </DynamicMobileHome>
-        </main>
-      </>
-    )
-  }
+  //         </DynamicMobileHome>
+  //       </main>
+  //     </>
+  //   )
+  // }
+  return (
+    <>
+      <Head>
+        <title>Gaia Cosmeceuticals</title>
+        <meta name="description" content="Gaia Cosmeceuticals" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.ico" type="image/gif" sizes='32x32' />
+      </Head>
+      <main>
+        <DynamicMobileHome>
+          
+        </DynamicMobileHome>
+      </main>
+    </>
+  )
 }

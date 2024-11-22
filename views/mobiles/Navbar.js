@@ -139,17 +139,14 @@ export default function NavbarMobileView() {
           </button>
         </Grid> */}
 
-        
+
 
 
       </Grid>
 
 
       <style jsx>{`
-        #navbar-mobile-logo {
-          
-        }
-
+      
         button {
           outline: none;
           background-color: transparent;

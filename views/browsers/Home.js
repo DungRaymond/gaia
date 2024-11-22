@@ -13,16 +13,16 @@ export default function HomeBrowserView() {
       <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
         <video width={0} height={0} sizes="100vw" 
               autoPlay playsInline muted loop preload='true' 
-              style={{zIndex: -99, 
+              style={{zindex: -99, 
                       width: '99%', height: 'auto',
                       padding: '0 auto'
               }}>
           <source src='https://res.cloudinary.com/da624thia/video/upload/v1721231392/gaia/video2.mp4' type='video/mp4' />
         </video>
-        {/* <div width={1549} height={748} style={{position: 'relative', zIndex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
+        {/* <div width={1549} height={748} style={{position: 'relative', zindex: 99, backgroundColor: 'rgba(0, 0, 0, 0.9)'}}>
             
         </div> */}
-        <Box style={{position: 'relative', zIndex: 99,
+        <Box style={{position: 'relative', zindex: 99,
               top: 'calc(-50vh)', fontFamily: 'Inter'
         }}>
           <p style={{position: 'relative', display: 'block', textAlign: 'center',
@@ -42,27 +42,27 @@ export default function HomeBrowserView() {
         direction={'row'} spacing={0}
         style={{backgroundColor: '#fff', padding: "calc(2vw - 6px) 0",
           position: 'relative', top: -116, fontFamily: 'Noto Sans' ,
-          zIndex: 10, fontSize: !dtWidthMatches? "calc(2vw - 12px)" : 'calc(1em + 1vw)'
+          zindex: 10, fontSize: !dtWidthMatches? "calc(2vw - 12px)" : 'calc(1em + 1vw)'
         }}>
-        <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
+        <Grid container lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon1' src={'/1-3.png'} width={0} height={0} sizes='100vw'
-                style={{zIndex: -99, 
+                style={{zindex: -99, 
                   width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto',
                   padding: '0 auto', marginLeft: 0
                   }}/>
           <p>CHỐNG LÃO HOÁ HIỆU QUẢ HƠN</p>
         </Grid>
-        <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
+        <Grid container lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon2' src={'/2-2.png'} width={0} height={0} sizes="100vw" 
-                style={{zIndex: -99, 
+                style={{zindex: -99, 
                   width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto',
                   padding: '0 auto'
                   }}/>
           <p>TĂNG CƯỜNG CHỨC NĂNG TẾ BÀO DA</p>
         </Grid>
-        <Grid container item lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
+        <Grid container lg={4} md={3} alignItems={'center'} justifyContent={'center'} spacing={0}>
           <Image alt='icon3' src={'/3-2.png'} width={0} height={0} sizes='100vw'
-                style={{zIndex: -99, 
+                style={{zindex: -99, 
                   width: dtWidthMatches? 'calc(1em + 2vw)' : 'calc(3em + 2vw)', height: 'auto'
                   }} />
           <p>NGHIÊN CỨU KHOA HỌC CHUYÊN SÂU</p>
@@ -74,7 +74,7 @@ export default function HomeBrowserView() {
           }}>
             <img src={'/banner/banner1.png'} alt='banner-home'
               style={{width: '99%', height: 'auto'}} /> 
-            <Box style={{position: 'relative', zIndex: 99,
+            <Box style={{position: 'relative', zindex: 99,
                   top: textWidthMatches?'-270px':'calc(-300px - 5vw)'
               }}  
             >
@@ -102,7 +102,7 @@ export default function HomeBrowserView() {
                 Bởi vì sự biến đổi của làn da bắt đầu bằng việc phục hồi sức khỏe của từng tế bào
               </p>
               <br/>
-              <Grid container item justifyContent={'center'} id='hieuthem'>
+              <Grid container justifyContent={'center'} id='hieuthem'>
                 <Link href="/about" style={{textAlign: 'center', fontFamily: ["Source Sans Pro", 'Arial', 'Helvetica', 'sans-serif'],
                     fontSize: '0.8em', borderBottom: '#777 2px solid', width: 'auto', display: 'inline-block',
                     padding: '0 auto', textDecoration: 'none', color: '#000', lineHeight: '14px'}}>
@@ -115,7 +115,7 @@ export default function HomeBrowserView() {
 
       {/* SHELF ITEMS */}
       <Grid container alignItems={'center'} justifyContent={'center'} spacing={0}>
-        <Grid item sx={12} lg={12} md={12}>
+        <Grid size={12}>
           <Box>
             <p style={{textAlign: 'center', fontFamily: 'Source Sans Pro', fontSize: 14}} >
               SẢN PHẨM GỐC SINH HỌC
@@ -128,7 +128,7 @@ export default function HomeBrowserView() {
           
 
         </Grid>
-          <Grid item md={4}>
+          <Grid size={12}>
             <HomeShelfItem />
           </Grid>
       </Grid>

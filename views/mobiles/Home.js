@@ -46,11 +46,11 @@ export default function HomeMobileView() {
               }}>
 
               <img alt='banner-home' src={'https://res.cloudinary.com/da624thia/image/upload/v1721239381/gaia/banner/banner-home-5_1.png'} 
-                  style={{width: 'auto', height: mbScreenMatch?'500px':'600px', zIndex: -99,
+                  style={{width: 'auto', height: mbScreenMatch?'500px':'600px', zindex: -99,
                       position: 'relative', 
                   }}/>
               <Box
-                style={{position: 'relative', zIndex: 99,
+                style={{position: 'relative', zindex: 99,
                     top: mbScreenMatch?'-430px':'-400px'
                 }}  
               >
@@ -138,7 +138,7 @@ export default function HomeMobileView() {
               router.push('/products/daily')
             }}>
               <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Daily_1-460x690.jpg'
-                style={{ maxWidth: "100%" }} zIndex='-99' />
+                style={{ maxWidth: "100%" }} zindex='-99' />
           </button>
                 <p style={{textAlign: 'center', color: '#000',
                         fontSize: '15px', fontWeight: 500,
