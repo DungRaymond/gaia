@@ -83,7 +83,7 @@ export default function FooterMobileView(_font) {
           </Grid>
       
           <Grid size={'grow'} marginLeft={'2px'}>
-            <FtButton href='policy/deliver' router={router}>
+            <FtButton href='/policy/deliver' router={router}>
             <span className={nunito.className}>
               •  chính sách giao hàng
 
@@ -91,7 +91,7 @@ export default function FooterMobileView(_font) {
             </FtButton>
           </Grid>
           <Grid size={'grow'} marginLeft={'2px'}>
-            <FtButton href='policy/payment' router={router}>
+            <FtButton href='/policy/payment' router={router}>
               <span className={nunito.className}>
                 •  chính sách thanh toán
 
@@ -100,7 +100,7 @@ export default function FooterMobileView(_font) {
             </FtButton>
           </Grid>
           <Grid size={'grow'} marginLeft={'2px'} >
-            <FtButton href='policy/purchase' router={router}>
+            <FtButton href='/policy/purchase' router={router}>
               <span className={nunito.className}>
                 •  chính sách mua hàng
 
@@ -108,7 +108,7 @@ export default function FooterMobileView(_font) {
             </FtButton>
           </Grid>
           <Grid size={'grow'} marginLeft={'2px'} >
-            <FtButton href='policy/security' router={router}>
+            <FtButton href='/policy/security' router={router}>
               <span className={nunito.className}>
                 •  chính sách bảo mật
 

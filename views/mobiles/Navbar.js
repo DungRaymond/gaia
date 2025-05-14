@@ -115,7 +115,7 @@ export default function NavbarMobileView() {
             router.push('/')
           }}>
             
-            <Image src={'/gaia-mono.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={0} height={0} 
+            <Image src={'/gaia-mono-enhanced.png'} alt='logo' sizes='(max-width: 200px) 16vw 33vw' width={0} height={0} 
                   style={{objectFit: "contain",
                           width: "132px", height: 'auto'
                   }}/>
