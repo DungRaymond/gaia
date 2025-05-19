@@ -32,14 +32,35 @@ export default function HomeMobileView() {
 
     return (
         <>
-          <Grid container alignItems={'center'} justifyContent={'center'} marginTop={1}>
-            <video autoPlay playsInline muted loop preload='true' 
+          {/* <Grid container alignItems={'center'} justifyContent={'center'} marginTop={1}>
+            <video autoPlay playsInline muted loop preload='auto' 
                     style={{width: 'calc(100vw - 20px)', height: 'auto',
                         
                       }}>
                 <source src='https://res.cloudinary.com/da624thia/video/upload/v1731922342/gaia/video2_2.mp4' type='video/mp4' />
               </video>
+          </Grid> */}
+          <Grid container style={{ padding: 0, margin: 0, marginTop: '15px' }} alignItems="center" justifyContent="center">
+            <video
+              autoPlay
+              playsInline
+              muted
+              loop
+              preload="auto"
+              style={{
+                width: '100vw',
+                height: 'auto',
+                display: 'block',
+              }}
+            >
+              <source
+                src="https://res.cloudinary.com/da624thia/video/upload/v1731922342/gaia/video2_2.mp4"
+                type="video/mp4"
+              />
+            </video>
           </Grid>
+
+
 
           <Grid container alignItems={'center'} justifyContent={'center'}
               style={{position: '', padding: '0 14px', overflow: 'hidden', height: mbScreenMatch?'500px':'600px'
