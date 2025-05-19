@@ -8,6 +8,7 @@ import { Montserrat_Alternates } from "next/font/google";
 import { useRouter } from 'next/router'
 import Link from "next/link";
 import useMediaQuery from "@mui/material/useMediaQuery";
+import ProductList from '../../products/ProductList.js'
 
 const mont = Montserrat({
   subsets: ['latin'],
@@ -112,6 +113,12 @@ export default function HomeMobileView() {
 
 
 {/*  list sản Phẩm */}
+
+{/* <hr/>
+      <ProductList />
+<hr/> */}
+
+          
 
         
         <Grid container alignItems={'center'} alignContent={'center'} justifyContent={'center'} marginTop={8} marginBottom={10}>

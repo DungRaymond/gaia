@@ -108,7 +108,7 @@ export default function NavbarMobileView() {
         </Grid>
 
 
-        <Grid container size={10} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'center'}
+        {/* <Grid container size={10} id="navbar-mobile-logo" justifyContent={"center"} alignItems={'center'}
             sx={{}} >
           <button onClick={(e) => {
             e.preventDefault();
@@ -120,7 +120,47 @@ export default function NavbarMobileView() {
                           width: "132px", height: 'auto'
                   }}/>
           </button>
+        </Grid> */}
+        <Grid
+          container
+          id="navbar-mobile-logo"
+          justifyContent="center"
+          alignItems="center"
+          sx={{ height: '100%' }} // đảm bảo có chiều cao để alignItems hoạt động
+        >
+          <Grid item>
+            <button
+              onClick={(e) => {
+                e.preventDefault();
+                router.push('/');
+              }}
+              style={{
+                background: 'none',
+                border: 'none',
+                padding: 0,
+                cursor: 'pointer',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}
+            >
+              <Image
+                src="/gaia-mono-enhanced.png"
+                alt="logo"
+                sizes="(max-width: 200px) 16vw 33vw"
+                width={132}
+                height={0}
+                style={{
+                  objectFit: 'contain',
+                  width: '132px',
+                  height: 'auto',
+                  display: 'block',
+                }}
+              />
+            </button>
+          </Grid>
         </Grid>
+
 
         <Grid size={1}>
 
