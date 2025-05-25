@@ -8,7 +8,8 @@ import { Montserrat_Alternates } from "next/font/google";
 import { useRouter } from 'next/router'
 import Link from "next/link";
 import useMediaQuery from "@mui/material/useMediaQuery";
-import ProductList from '../../products/ProductList.js'
+import ProductCarousel from "@/components/mobiles/ProductCarousel";
+// import ProductList from '../../products/ProductList.js'
 
 const mont = Montserrat({
   subsets: ['latin'],
@@ -136,78 +137,13 @@ export default function HomeMobileView() {
                     fontSize: '1.8em', fontWeight: 500,
                     fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                 }}>
-                  BÁN CHẠY NHẤT
+                  NỔI BẬT TỪ <br/> DERMAGENETIC
             </p>
           </Grid>
         </Grid>
 
-
-        <Grid container alignItems={'center'} justifyContent={'center'} marginBottom={16}>
-          <Grid size={5.5}>
-            <button onClick={(e) => {
-              e.preventDefault();
-              router.push('/products/botanical')
-            }}>
-
-              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Botanical-460x690.jpg'
-                style={{ maxWidth: "100%" }}/>
-
-            </button>
-              <p style={{textAlign: 'start', color: '#000',
-                      fontSize: '15px', fontWeight: 500,
-                      fontFamily: ['Inter', 'Helvetica', 'sans-serif']
-                }}>
-                  Bọt Rửa Rặt Botanical
-              </p>
-          </Grid>
-          <Grid size={5.5}>
-          <button onClick={(e) => {
-              e.preventDefault();
-              router.push('/products/daily')
-            }}>
-              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Daily_1-460x690.jpg'
-                style={{ maxWidth: "100%" }} zindex='-99' />
-          </button>
-                <p style={{textAlign: 'center', color: '#000',
-                        fontSize: '15px', fontWeight: 500,
-                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
-                  }}>
-                    Daily Microexfoliant AM-PM
-                </p>
-          </Grid>
-          <Grid size={5.5}>
-          <button onClick={(e) => {
-              e.preventDefault();
-              router.push('/products/nzyme')
-            }}>
-
-              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993389/gaia/shelf-small/Nzyme_1-460x690.jpg'
-                style={{ maxWidth: "100%" }}/>
-
-            </button>
-                <p style={{textAlign: 'center', color: '#000',
-                        fontSize: '15px', fontWeight: 500,
-                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
-                  }}>
-                    Tinh Chất Nzyme 
-                </p>
-          </Grid>
-          <Grid size={5.5}>
-          <button onClick={(e) => {
-              e.preventDefault();
-              router.push('/products/botolift')
-            }}>
-              <img alt='product' src='https://res.cloudinary.com/da624thia/image/upload/v1721993388/gaia/shelf-small/Botolift_1-460x690.jpg'
-                style={{ maxWidth: "100%" }}/>
-          </button>
-                <p style={{textAlign: 'center', color: '#000',
-                        fontSize: '15px', fontWeight: 500,
-                        fontFamily: ['Inter', 'Helvetica', 'sans-serif']
-                  }}>
-                    Kem Botolift AM-PM
-                </p>
-          </Grid>
-        </Grid>
+        <ProductCarousel />
+        
         
         <Grid container alignItems={'center'} justifyContent={'center'} marginBottom={16}>
 
@@ -222,7 +158,7 @@ export default function HomeMobileView() {
                       fontSize: '16px', fontWeight: 400,
                       fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                   }}>
-                    INSIDE OUR
+                    LẮNG NGHE LÀN DA
               </p>
             <p style={{textAlign: 'start', color: '#000',
                     fontSize: '24px', fontWeight: 400,
@@ -264,7 +200,7 @@ export default function HomeMobileView() {
                           fontSize: '16px', fontWeight: 400,
                           fontFamily: ['Inter', 'Helvetica', 'sans-serif']
                       }}>
-                        INSIDE OUR
+                        LẮNG NGHE LÀN DA
                 </p>
                 <p style={{textAlign: 'end', color: '#000',
                         fontSize: '24px', fontWeight: 400,

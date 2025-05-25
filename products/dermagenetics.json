@@ -1,0 +1,102 @@
+
+[
+  {
+    "id": 1,
+    "title": "Alpha Serum",
+    "description": "Serum with pure retinol and vitamins C, E and F against aging. 50ml",
+    "category": "Anti-aging, serum, Vitamin A",
+    "price": "104.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160841/Alpha-Serum_1-460x690_ytdwkq.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160784/Alpha-Serum_2-460x690_rqlnsn.jpg"
+  },
+  {
+    "id": 2,
+    "title": "A-mela",
+    "description": "Specialized antioxidant product that protects against environmental damage (oxidation) and endogenous skin aging. 50ml",
+    "category": "Antioxidant",
+    "price": "109.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/A-mela_1-460x690_yindrr.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/A-mela_2-460x690_xgjpo1.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Anagin",
+    "description": "Face firming cream-mask, ideal for all skin types and all problems. 50ml",
+    "category": "Anti-aging",
+    "price": "138.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Anagin_1-460x690_t9ajqn.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Anagin_2-460x690_wkajrk.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Antimic",
+    "description": "Cleansing hand gel, positively charged with antiseptic action. 100ml",
+    "category": "Body, Cleaning",
+    "price": "20.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Antimic_1-460x690_yecikj.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160788/Antimic_2-1-460x690_ohqc84.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Antiox",
+    "description": "Innovative combination of active antioxidant ingredients that work synergistically to restore skin health and prevent premature aging on a daily basis. 50ml",
+    "category": "Anti-aging, Antioxidant",
+    "price": "104.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160786/Antiox_1-460x690_ej0xhk.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160786/Antiox_3-460x690_ollweq.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Apotox",
+    "description": "Activated carbon mask that washes off with water, ideal for deep cleansing, renewal and detoxification of the skin. 100ml",
+    "category": "Masks prebiotics, anti-aging, antioxidant",
+    "price": "55.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160786/Apotox_1-460x690_m7ntyf.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160786/Apotox_2-460x690_zgu4cj.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Bioci",
+    "description": "Ampoules rich in anti-inflammatory and antioxidant active ingredients. 2ml",
+    "category": "Anti-aging, Antioxidant",
+    "price": "33.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160786/Bioci_1-460x690_agdewo.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160787/Bioci_2-1-460x690_vbzimv.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Biomag",
+    "description": "Serum for moisturizing, tightening and brightening the skin. 50ml",
+    "category": "Acne",
+    "price": "81.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160787/Biomag_1-460x690_ribj2f.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160787/Biomag_2-460x690_boosro.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Botanical",
+    "description": "Cleanser with mild exfoliating action that does not irritate the skin. 400ml",
+    "category": "Cleansers",
+    "price": "58.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160784/Botanical-460x690_onfcnr.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160784/Botanical-460x690_onfcnr.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Botolift",
+    "description": "Rich and instantly absorbable cream, with oligopeptides for visible tightening and strong antiaging action. 75ml",
+    "category": "Anti-aging",
+    "price": "92.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160784/Botolift_1-460x690_esuf4n.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Botolift_2-460x690_tncz87.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Brightening Forte Gel",
+    "description": "Specialized antioxidant serum. 50ml",
+    "category": "Antioxidant, Vitamin C",
+    "price": "84.00€",
+    "image1": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Brightening-Forte-Gel_2-460x690_exnckd.jpg",
+    "image2": "https://res.cloudinary.com/da624thia/image/upload/v1748160785/Brightening-Forte-Gel_2-460x690_exnckd.jpg"
+  }
+]
