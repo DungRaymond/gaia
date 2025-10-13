@@ -253,8 +253,8 @@ export default function MaintenancePage() {
               }}
             >
               Nếu có thắc mắc, vui lòng liên hệ:{' '}
-              <p>Hotline: 093 247 1988</p>
-              <a href="mailto:info@gaiacosmetics.vn">info@gaiacosmetics.vn</a>
+              <a href="mailto:info@gaiacosmetics.vn">info@gaiacosmetics.vn</a><br/>
+              <a href="tel:+84932471988">Hotline: 0932471988</a>
             </Typography>
           </Box>
         </Container>
