@@ -253,7 +253,8 @@ export default function MaintenancePage() {
               }}
             >
               Nếu có thắc mắc, vui lòng liên hệ:{' '}
-              <a href="mailto:support@example.com">support@example.com</a>
+              <p>Hotline: 093 247 1988</p>
+              <a href="mailto:info@gaiacosmetics.vn">info@gaiacosmetics.vn</a>
             </Typography>
           </Box>
         </Container>
