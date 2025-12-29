@@ -44,14 +44,7 @@ export default function FooterMobileView(_font) {
             </Typography>
           </Grid>
 
-          <Grid container size={'grow'} alignItems={'center'} marginLeft={''} marginTop={2}>
-            <FactoryIcon sx={{fontSize: '1em'}}>
-              
-            </FactoryIcon>
-            <Typography id="footer-gaia-title" variant="h6" lineHeight={1} component="h4" paddingLeft={'10px'} fontSize={'0.8em'} fontWeight={300} className={montserrat.className}>
-              Địa Chỉ: Lô TT16-11, KĐT Văn Phú, phường Phú La, <br/>quận Hà Đông, TP Hà Nội
-            </Typography>
-          </Grid>
+          
 
           <Grid container size={'grow'} alignItems={'center'} marginLeft={''} marginTop={1}>
             <PhoneIcon sx={{fontSize: '1em'}}>
