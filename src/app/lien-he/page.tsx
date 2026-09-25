@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 const INFO = [
   { icon: MapPin, label: "Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội" },
   { icon: Phone, label: "0868880418" },
-  { icon: Mail, label: "lienhe@khoiminheye.vn" },
+  { icon: Mail, label: "gaiacosmetics256@gmail.com" },
   { icon: Clock, label: "Thứ 2 – Thứ 7: 8:00 – 19:00" },
 ];
 
