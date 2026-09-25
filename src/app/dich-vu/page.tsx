@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { Eye, Glasses, ScanEye, Stethoscope, Baby, Sun } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/dich-vu" },
   title: "Dịch vụ — Khôi Minh Eye Clinic",
   description: "Các dịch vụ khám và điều trị mắt tại Khôi Minh Eye Clinic.",
 };

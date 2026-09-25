@@ -3,6 +3,7 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import BookingForm from "@/components/BookingForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/lien-he" },
   title: "Liên hệ & Đặt lịch — Khôi Minh Eye Clinic",
   description: "Đặt lịch khám mắt hoặc liên hệ trực tiếp với Khôi Minh Eye Clinic.",
 };

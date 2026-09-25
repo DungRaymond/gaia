@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { GraduationCap } from "lucide-react";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/gioi-thieu" },
   title: "Giới thiệu — Khôi Minh Eye Clinic",
   description: "Câu chuyện, giá trị và đội ngũ bác sĩ của Khôi Minh Eye Clinic.",
 };
