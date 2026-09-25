@@ -1,0 +1,52 @@
+import Link from "next/link";
+import IrisMark from "./IrisMark";
+
+export default function Footer() {
+  return (
+    <footer className="border-t border-ink/10 bg-navy-deep text-paper">
+      <div className="mx-auto max-w-6xl px-6 py-14">
+        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr_1fr]">
+          <div>
+            <div className="flex items-center gap-2.5">
+              <IrisMark className="h-7 w-7 text-amber" />
+              <span className="font-display text-lg font-semibold">Thanh Thị</span>
+            </div>
+            <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-paper/65">
+              Phòng khám chuyên khoa mắt, đồng hành cùng thị lực của bạn qua
+              từng giai đoạn cuộc sống.
+            </p>
+          </div>
+
+          <div>
+            <p className="text-[13px] font-medium uppercase tracking-wide text-paper/50">
+              Điều hướng
+            </p>
+            <ul className="mt-4 space-y-2.5 text-[14px] text-paper/75">
+              <li><Link href="/" className="hover:text-amber">Trang chủ</Link></li>
+              <li><Link href="/dich-vu" className="hover:text-amber">Dịch vụ</Link></li>
+              <li><Link href="/gioi-thieu" className="hover:text-amber">Giới thiệu</Link></li>
+              <li><Link href="/lien-he" className="hover:text-amber">Liên hệ</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <p className="text-[13px] font-medium uppercase tracking-wide text-paper/50">
+              Liên hệ
+            </p>
+            <ul className="mt-4 space-y-2.5 text-[14px] text-paper/75">
+              <li>28 Nguyễn Huy Tưởng, Thanh Xuân, Hà Nội</li>
+              <li>(024) 3775 8899</li>
+              <li>lienhe@thanhthieye.vn</li>
+              <li>T2–T7: 8:00 – 19:00</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-[13px] text-paper/45 sm:flex-row sm:items-center sm:justify-between">
+          <p>© {new Date().getFullYear()} Nhãn Khoa Thanh Thị. Mọi quyền được bảo lưu.</p>
+          <p>Được tạo với Next.js</p>
+        </div>
+      </div>
+    </footer>
+  );
+}

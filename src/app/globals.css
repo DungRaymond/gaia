@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: "Space Grotesk", "Avenir Next", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Inter", "Segoe UI", system-ui, sans-serif;
+
+  --color-ink: #12181B;
+  --color-paper: #F4F6F5;
+  --color-paper-dim: #E9EDEB;
+  --color-navy: #0E3B3D;
+  --color-navy-deep: #082526;
+  --color-teal: #1F6F6B;
+  --color-amber: #D9A441;
+  --color-amber-soft: #F0D9A6;
+  --color-clay: #C0603F;
+  --color-mist: #A9BDB9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display), system-ui, sans-serif;
+}
+
+::selection {
+  background: var(--color-amber-soft);
+  color: var(--color-navy-deep);
+}
+
+.ring-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(18, 24, 27, 0.08) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .iris-spin {
+    animation: iris-spin 60s linear infinite;
+  }
+}
+
+@keyframes iris-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
