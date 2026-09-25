@@ -3,8 +3,8 @@ import type { Metadata } from "next";
 import { Eye, Glasses, ScanEye, Stethoscope, Baby, Sun } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Dịch vụ — Nhãn Khoa Thanh Thị",
-  description: "Các dịch vụ khám và điều trị mắt tại phòng khám Thanh Thị.",
+  title: "Dịch vụ — Phòng khám mắt Khôi Nguyên",
+  description: "Các dịch vụ khám và điều trị mắt tại phòng khám Khôi Nguyên.",
 };
 
 const SERVICES = [

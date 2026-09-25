@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { GraduationCap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Giới thiệu — Nhãn Khoa Thanh Thị",
-  description: "Câu chuyện, giá trị và đội ngũ bác sĩ của phòng khám Thanh Thị.",
+  title: "Giới thiệu — Phòng khám mắt Khôi Nguyên",
+  description: "Câu chuyện, giá trị và đội ngũ bác sĩ của phòng khám Khôi Nguyên.",
 };
 
 const DOCTORS = [
@@ -51,7 +51,7 @@ export default function AboutPage() {
             </h1>
           </div>
           <p className="text-[15px] leading-relaxed text-ink/65">
-            Thanh Thị mở cửa năm 2013 với một phòng khám duy nhất. Hơn một
+            Khôi Nguyên mở cửa năm 2013 với một phòng khám duy nhất. Hơn một
             thập kỷ sau, chúng tôi vẫn giữ nguyên nguyên tắc ban đầu: mỗi
             bệnh nhân xứng đáng được dành đủ thời gian để được lắng nghe.
           </p>

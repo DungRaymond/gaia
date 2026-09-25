@@ -48,7 +48,7 @@ export default function Home() {
               giữ gìn thị lực cho mai sau.
             </h1>
             <p className="mt-6 max-w-md text-[16px] leading-relaxed text-ink/65">
-              Thanh Thị đồng hành cùng bạn từ lần khám đầu tiên đến những năm
+              Khôi Nguyên đồng hành cùng bạn từ lần khám đầu tiên đến những năm
               tháng sau này, với đội ngũ bác sĩ tận tâm và trang thiết bị
               chẩn đoán hiện đại.
             </p>
