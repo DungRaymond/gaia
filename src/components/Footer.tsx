@@ -40,7 +40,7 @@ export default function Footer() {
                 </a>
               </li>
               <li><a href="tel:0868880418" className="hover:text-amber hover:underline">0868880418</a></li>
-              <li>gaiacosmetics256@gmail.com</li>
+              <li>khoiminhpkm@gmail.com</li>
               <li>T2–T7: 8:00 – 19:00</li>
             </ul>
           </div>

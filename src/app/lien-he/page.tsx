@@ -12,7 +12,7 @@ const MAP_URL = "https://www.google.com/maps/search/?api=1&query=14TT16+Khu+do+t
 const INFO = [
   { icon: MapPin, label: "Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội", href: MAP_URL },
   { icon: Phone, label: "0868880418", href: "tel:0868880418" },
-  { icon: Mail, label: "gaiacosmetics256@gmail.com" },
+  { icon: Mail, label: "khoiminhpkm@gmail.com" },
   { icon: Clock, label: "Thứ 2 – Thứ 7: 8:00 – 19:00" },
 ];
 
