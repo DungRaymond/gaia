@@ -48,7 +48,7 @@ export default function Home() {
               giữ gìn thị lực cho mai sau.
             </h1>
             <p className="mt-6 max-w-md text-[16px] leading-relaxed text-ink/65">
-              Khôi Nguyên đồng hành cùng bạn từ lần khám đầu tiên đến những năm
+              Khôi Minh Eye Clinic đồng hành cùng bạn từ lần khám đầu tiên đến những năm
               tháng sau này, với đội ngũ bác sĩ tận tâm và trang thiết bị
               chẩn đoán hiện đại.
             </p>
@@ -70,7 +70,7 @@ export default function Home() {
 
             <dl className="mt-14 flex gap-10 border-t border-ink/10 pt-8">
               <div>
-                <dt className="font-display text-2xl font-semibold text-navy-deep">12 năm</dt>
+                <dt className="font-display text-2xl font-semibold text-navy-deep">5 năm</dt>
                 <dd className="mt-1 text-[13px] text-ink/55">hoạt động</dd>
               </div>
               <div>

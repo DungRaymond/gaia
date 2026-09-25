@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { GraduationCap } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Giới thiệu — Phòng khám mắt Khôi Nguyên",
-  description: "Câu chuyện, giá trị và đội ngũ bác sĩ của phòng khám Khôi Nguyên.",
+  title: "Giới thiệu — Khôi Minh Eye Clinic",
+  description: "Câu chuyện, giá trị và đội ngũ bác sĩ của Khôi Minh Eye Clinic.",
 };
 
 const DOCTORS = [
@@ -51,8 +51,8 @@ export default function AboutPage() {
             </h1>
           </div>
           <p className="text-[15px] leading-relaxed text-ink/65">
-            Khôi Nguyên mở cửa năm 2013 với một phòng khám duy nhất. Hơn một
-            thập kỷ sau, chúng tôi vẫn giữ nguyên nguyên tắc ban đầu: mỗi
+            Khôi Minh Eye Clinic mở cửa cách đây 5 năm với một phòng khám duy nhất. Từ đó,
+            chúng tôi vẫn giữ nguyên nguyên tắc ban đầu: mỗi
             bệnh nhân xứng đáng được dành đủ thời gian để được lắng nghe.
           </p>
         </div>

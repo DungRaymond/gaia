@@ -9,9 +9,9 @@ type RootLayoutProps = Readonly<{
 }>;
 
 export const metadata: Metadata = {
-  title: "Phòng khám mắt Khôi Nguyên — Chăm sóc mắt tận tâm",
+  title: "Khôi Minh Eye Clinic — Chăm sóc mắt tận tâm",
   description:
-    "Phòng khám mắt Khôi Nguyên: khám mắt tổng quát, đo kính, điều trị các bệnh về mắt và tư vấn chăm sóc thị lực cho cả gia đình.",
+    "Khôi Minh Eye Clinic: khám mắt tổng quát, đo kính, điều trị các bệnh về mắt và tư vấn chăm sóc thị lực cho cả gia đình.",
 };
 
 export default function RootLayout({ children }: RootLayoutProps) {

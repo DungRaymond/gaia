@@ -3,14 +3,14 @@ import { MapPin, Phone, Mail, Clock } from "lucide-react";
 import BookingForm from "@/components/BookingForm";
 
 export const metadata: Metadata = {
-  title: "Liên hệ & Đặt lịch — Phòng khám mắt Khôi Nguyên",
-  description: "Đặt lịch khám mắt hoặc liên hệ trực tiếp với phòng khám Khôi Nguyên.",
+  title: "Liên hệ & Đặt lịch — Khôi Minh Eye Clinic",
+  description: "Đặt lịch khám mắt hoặc liên hệ trực tiếp với Khôi Minh Eye Clinic.",
 };
 
 const INFO = [
   { icon: MapPin, label: "Số 11TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội" },
   { icon: Phone, label: "(024) 3775 8899" },
-  { icon: Mail, label: "lienhe@khoinguyeneye.vn" },
+  { icon: Mail, label: "lienhe@khoiminheye.vn" },
   { icon: Clock, label: "Thứ 2 – Thứ 7: 8:00 – 19:00" },
 ];
 
@@ -35,7 +35,7 @@ export default function ContactPage() {
 
           <div className="mt-10 overflow-hidden rounded-2xl border border-ink/10">
             <iframe
-              title="Bản đồ phòng khám Khôi Nguyên"
+              title="Bản đồ Khôi Minh Eye Clinic"
               src="https://www.google.com/maps?q=11TT16+Khu+do+thi+Van+Phu+Kien+Hung+Ha+Noi&output=embed"
               width="100%"
               height="260"

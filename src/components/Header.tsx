@@ -15,7 +15,7 @@ export default function Header() {
         <Link href="/" className="flex items-center gap-2.5 text-navy-deep">
           <IrisMark className="h-8 w-8 text-navy" />
           <span className="font-display text-lg font-semibold tracking-tight">
-            Khôi Nguyên
+            Khôi Minh Eye Clinic
           </span>
         </Link>
 

@@ -9,7 +9,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2.5">
               <IrisMark className="h-7 w-7 text-amber" />
-              <span className="font-display text-lg font-semibold">Khôi Nguyên</span>
+              <span className="font-display text-lg font-semibold">Khôi Minh Eye Clinic</span>
             </div>
             <p className="mt-4 max-w-xs text-[14px] leading-relaxed text-paper/65">
               Phòng khám chuyên khoa mắt, đồng hành cùng thị lực của bạn qua
@@ -36,14 +36,14 @@ export default function Footer() {
             <ul className="mt-4 space-y-2.5 text-[14px] text-paper/75">
               <li>Số 11TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội</li>
               <li>(024) 3775 8899</li>
-              <li>lienhe@khoinguyeneye.vn</li>
+              <li>lienhe@khoiminheye.vn</li>
               <li>T2–T7: 8:00 – 19:00</li>
             </ul>
           </div>
         </div>
 
         <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-[13px] text-paper/45 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} Phòng khám mắt Khôi Nguyên. Mọi quyền được bảo lưu.</p>
+          <p>© {new Date().getFullYear()} Khôi Minh Eye Clinic. Mọi quyền được bảo lưu.</p>
           <p>Được tạo với Next.js</p>
         </div>
       </div>
