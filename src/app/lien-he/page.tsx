@@ -8,8 +8,8 @@ export const metadata: Metadata = {
 };
 
 const INFO = [
-  { icon: MapPin, label: "Số 11TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội" },
-  { icon: Phone, label: "(024) 3775 8899" },
+  { icon: MapPin, label: "Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội" },
+  { icon: Phone, label: "0868880418" },
   { icon: Mail, label: "lienhe@khoiminheye.vn" },
   { icon: Clock, label: "Thứ 2 – Thứ 7: 8:00 – 19:00" },
 ];
@@ -36,7 +36,7 @@ export default function ContactPage() {
           <div className="mt-10 overflow-hidden rounded-2xl border border-ink/10">
             <iframe
               title="Bản đồ Khôi Minh Eye Clinic"
-              src="https://www.google.com/maps?q=11TT16+Khu+do+thi+Van+Phu+Kien+Hung+Ha+Noi&output=embed"
+              src="https://www.google.com/maps?q=14TT16+Khu+do+thi+Van+Phu+Kien+Hung+Ha+Noi&output=embed"
               width="100%"
               height="260"
               style={{ border: 0 }}

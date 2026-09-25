@@ -34,8 +34,8 @@ export default function Footer() {
               Liên hệ
             </p>
             <ul className="mt-4 space-y-2.5 text-[14px] text-paper/75">
-              <li>Số 11TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội</li>
-              <li>(024) 3775 8899</li>
+              <li>Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội</li>
+              <li>0868880418</li>
               <li>lienhe@khoiminheye.vn</li>
               <li>T2–T7: 8:00 – 19:00</li>
             </ul>
