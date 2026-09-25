@@ -7,9 +7,11 @@ export const metadata: Metadata = {
   description: "Đặt lịch khám mắt hoặc liên hệ trực tiếp với Khôi Minh Eye Clinic.",
 };
 
+const MAP_URL = "https://www.google.com/maps/search/?api=1&query=14TT16+Khu+do+thi+Van+Phu+Kien+Hung+Ha+Noi";
+
 const INFO = [
-  { icon: MapPin, label: "Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội" },
-  { icon: Phone, label: "0868880418" },
+  { icon: MapPin, label: "Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội", href: MAP_URL },
+  { icon: Phone, label: "0868880418", href: "tel:0868880418" },
   { icon: Mail, label: "gaiacosmetics256@gmail.com" },
   { icon: Clock, label: "Thứ 2 – Thứ 7: 8:00 – 19:00" },
 ];
@@ -25,10 +27,14 @@ export default function ContactPage() {
       <div className="mt-12 grid gap-12 md:grid-cols-[0.9fr_1.1fr]">
         <div>
           <ul className="space-y-5">
-            {INFO.map(({ icon: Icon, label }) => (
+            {INFO.map(({ icon: Icon, label, href }) => (
               <li key={label} className="flex items-start gap-3 text-[15px] text-ink/70">
                 <Icon className="mt-0.5 h-5 w-5 shrink-0 text-teal" strokeWidth={1.6} />
-                {label}
+                {href ? (
+                  <a href={href} className="hover:text-teal hover:underline" aria-label={label}>
+                    {label}
+                  </a>
+                ) : label}
               </li>
             ))}
           </ul>

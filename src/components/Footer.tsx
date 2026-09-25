@@ -34,8 +34,12 @@ export default function Footer() {
               Liên hệ
             </p>
             <ul className="mt-4 space-y-2.5 text-[14px] text-paper/75">
-              <li>Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội</li>
-              <li>0868880418</li>
+              <li>
+                <a href="https://www.google.com/maps/search/?api=1&query=14TT16+Khu+do+thi+Van+Phu+Kien+Hung+Ha+Noi" className="hover:text-amber hover:underline">
+                  Số 14TT16, Khu đô thị Văn Phú, Kiến Hưng, Hà Nội
+                </a>
+              </li>
+              <li><a href="tel:0868880418" className="hover:text-amber hover:underline">0868880418</a></li>
               <li>gaiacosmetics256@gmail.com</li>
               <li>T2–T7: 8:00 – 19:00</li>
             </ul>
