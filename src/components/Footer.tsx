@@ -48,7 +48,6 @@ export default function Footer() {
 
         <div className="mt-12 flex flex-col gap-2 border-t border-paper/10 pt-6 text-[13px] text-paper/45 sm:flex-row sm:items-center sm:justify-between">
           <p>© {new Date().getFullYear()} Khôi Minh Eye Clinic. Mọi quyền được bảo lưu.</p>
-          <p>Được tạo với Next.js</p>
         </div>
       </div>
     </footer>
