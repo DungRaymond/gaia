@@ -9,19 +9,9 @@ export const metadata: Metadata = {
 
 const DOCTORS = [
   {
-    name: "BS.CKI Nguyễn Thanh Hà",
-    role: "Sáng lập & Trưởng phòng khám",
-    bio: "15 năm kinh nghiệm nhãn khoa, chuyên sâu về bệnh lý võng mạc và đục thủy tinh thể.",
-  },
-  {
-    name: "BS. Lê Minh Thư",
-    role: "Nhãn khoa nhi",
-    bio: "Chuyên khám và theo dõi cận thị học đường, nhược thị và lác mắt ở trẻ em.",
-  },
-  {
-    name: "BS. Phạm Đức Anh",
-    role: "Khúc xạ & kính thuốc",
-    bio: "Chuyên đo khúc xạ, tư vấn kính áp tròng và kiểm soát tiến triển cận thị.",
+    name: "PGS.TS Nguyễn Đình Ngân",
+    role: "Phó Giám đốc Viện 103",
+    bio: "Khoa Mắt.",
   },
 ];
 
@@ -77,7 +67,7 @@ export default function AboutPage() {
           <h2 className="font-display text-3xl font-semibold tracking-tight text-navy-deep">
             Đội ngũ bác sĩ
           </h2>
-          <div className="mt-10 grid gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10 sm:grid-cols-3">
+          <div className="mx-auto mt-10 grid w-full max-w-xl gap-px overflow-hidden rounded-2xl border border-ink/10 bg-ink/10">
             {DOCTORS.map((doc) => (
               <div key={doc.name} className="bg-paper p-7">
                 <GraduationCap className="h-6 w-6 text-teal" strokeWidth={1.6} />
